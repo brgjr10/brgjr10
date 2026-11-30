@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:25:14.048Z",
+  "generatedAt": "2026-11-30T07:56:16.795Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,7 +18,7 @@
   "totals": {
     "publicRepos": 41,
     "ownedRepos": 41,
-    "commits": 869,
+    "commits": 878,
     "stars": 6,
     "starRepos": [
       "watson-osint-linux",
@@ -28,21 +28,21 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-11-29T20:21:34Z",
-    "activeThisMonth": 253,
+    "lastPush": "2026-11-30T05:57:21Z",
+    "activeThisMonth": 262,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 26294276,
-      "pct": 63.8
+      "bytes": 26537184,
+      "pct": 64
     },
     {
       "name": "TypeScript",
       "bytes": 5521593,
-      "pct": 13.4
+      "pct": 13.3
     },
     {
       "name": "Rust",
@@ -52,11 +52,11 @@
     {
       "name": "JavaScript",
       "bytes": 3171229,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "Python",
-      "bytes": 1687201,
+      "bytes": 1691725,
       "pct": 4.1
     },
     {
@@ -118,68 +118,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-16",
+        "end": "2026-08-17",
         "count": 3
       },
       {
-        "end": "2026-08-23",
-        "count": 20
+        "end": "2026-08-24",
+        "count": 68
       },
       {
-        "end": "2026-08-30",
-        "count": 79
+        "end": "2026-08-31",
+        "count": 31
       },
       {
-        "end": "2026-09-06",
+        "end": "2026-09-07",
         "count": 0
       },
       {
-        "end": "2026-09-13",
+        "end": "2026-09-14",
         "count": 0
       },
       {
-        "end": "2026-09-20",
+        "end": "2026-09-21",
         "count": 0
       },
       {
-        "end": "2026-09-27",
-        "count": 0
+        "end": "2026-09-28",
+        "count": 23
       },
       {
-        "end": "2026-10-04",
-        "count": 157
+        "end": "2026-10-05",
+        "count": 155
       },
       {
-        "end": "2026-10-11",
-        "count": 62
+        "end": "2026-10-12",
+        "count": 51
       },
       {
-        "end": "2026-10-18",
-        "count": 73
+        "end": "2026-10-19",
+        "count": 63
       },
       {
-        "end": "2026-10-25",
+        "end": "2026-10-26",
         "count": 54
       },
       {
-        "end": "2026-11-01",
-        "count": 15
+        "end": "2026-11-02",
+        "count": 79
       },
       {
-        "end": "2026-11-08",
-        "count": 64
+        "end": "2026-11-09",
+        "count": 0
       },
       {
-        "end": "2026-11-15",
-        "count": 48
+        "end": "2026-11-16",
+        "count": 80
       },
       {
-        "end": "2026-11-22",
-        "count": 111
+        "end": "2026-11-23",
+        "count": 79
       },
       {
-        "end": "2026-11-29",
-        "count": 15
+        "end": "2026-11-30",
+        "count": 24
       }
     ],
     "months": [
@@ -241,7 +241,7 @@
       },
       {
         "month": "2026-11",
-        "count": 253
+        "count": 262
       }
     ]
   },
@@ -389,28 +389,28 @@
     {
       "name": "auto-issuez",
       "description": "",
-      "language": "Python",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
       "topics": [],
       "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-11-29T20:21:34Z",
+      "pushedAt": "2026-11-30T05:57:21Z",
       "url": "https://github.com/brgjr10/auto-issuez",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 70,
-      "openIssues": 0,
+      "size": 222,
+      "openIssues": 22,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/auto-issuez/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "Python": 179270,
-        "HTML": 28451,
+        "HTML": 270886,
+        "Python": 183794,
         "Shell": 3241
       },
-      "commits": 11,
+      "commits": 20,
       "readmeImage": ""
     },
     {
@@ -421,19 +421,19 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-11-29T07:08:03Z",
+      "pushedAt": "2026-11-29T20:25:15Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 894,
-      "openIssues": 0,
+      "size": 900,
+      "openIssues": 15,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 191970,
+        "HTML": 192443,
         "JavaScript": 69620,
         "PowerShell": 202
       },
