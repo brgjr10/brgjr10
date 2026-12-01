@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:56:16.795Z",
+  "generatedAt": "2026-12-01T01:49:23.212Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -12,31 +12,34 @@
     "avatar": "https://avatars.githubusercontent.com/u/232129234?v=4",
     "createdAt": "2025-09-13T23:57:15Z",
     "followers": 1,
-    "following": 0,
+    "following": 6,
     "publicRepos": 41
   },
   "totals": {
     "publicRepos": 41,
     "ownedRepos": 41,
-    "commits": 878,
-    "stars": 6,
+    "commits": 880,
+    "stars": 10,
     "starRepos": [
       "watson-osint-linux",
+      "auto-issuez",
+      "radio-camera-bridge",
       "radioapp",
+      "kvistcode",
       "Zima-MCP",
       "satellite-app",
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-11-30T05:57:21Z",
-    "activeThisMonth": 262,
+    "lastPush": "2026-11-30T14:13:31Z",
+    "activeThisMonth": 0,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 26537184,
+      "bytes": 26537183,
       "pct": 64
     },
     {
@@ -118,68 +121,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-17",
-        "count": 3
-      },
-      {
-        "end": "2026-08-24",
-        "count": 68
-      },
-      {
-        "end": "2026-08-31",
-        "count": 31
-      },
-      {
-        "end": "2026-09-07",
+        "end": "2026-08-18",
         "count": 0
       },
       {
-        "end": "2026-09-14",
+        "end": "2026-08-25",
+        "count": 93
+      },
+      {
+        "end": "2026-09-01",
+        "count": 6
+      },
+      {
+        "end": "2026-09-08",
         "count": 0
       },
       {
-        "end": "2026-09-21",
+        "end": "2026-09-15",
         "count": 0
       },
       {
-        "end": "2026-09-28",
+        "end": "2026-09-22",
+        "count": 0
+      },
+      {
+        "end": "2026-09-29",
+        "count": 42
+      },
+      {
+        "end": "2026-10-06",
+        "count": 152
+      },
+      {
+        "end": "2026-10-13",
+        "count": 44
+      },
+      {
+        "end": "2026-10-20",
+        "count": 69
+      },
+      {
+        "end": "2026-10-27",
+        "count": 39
+      },
+      {
+        "end": "2026-11-03",
+        "count": 79
+      },
+      {
+        "end": "2026-11-10",
+        "count": 0
+      },
+      {
+        "end": "2026-11-17",
+        "count": 136
+      },
+      {
+        "end": "2026-11-24",
         "count": 23
       },
       {
-        "end": "2026-10-05",
-        "count": 155
-      },
-      {
-        "end": "2026-10-12",
-        "count": 51
-      },
-      {
-        "end": "2026-10-19",
-        "count": 63
-      },
-      {
-        "end": "2026-10-26",
-        "count": 54
-      },
-      {
-        "end": "2026-11-02",
-        "count": 79
-      },
-      {
-        "end": "2026-11-09",
-        "count": 0
-      },
-      {
-        "end": "2026-11-16",
-        "count": 80
-      },
-      {
-        "end": "2026-11-23",
-        "count": 79
-      },
-      {
-        "end": "2026-11-30",
-        "count": 24
+        "end": "2026-12-01",
+        "count": 26
       }
     ],
     "months": [
@@ -241,7 +244,11 @@
       },
       {
         "month": "2026-11",
-        "count": 262
+        "count": 264
+      },
+      {
+        "month": "2026-12",
+        "count": 0
       }
     ]
   },
@@ -250,7 +257,7 @@
       "name": "watson-osint-linux",
       "description": "Watson — free OSINT tool adapted for Linux: people search across public sites by nickname, email, phone or website. ",
       "language": "TypeScript",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "topics": [],
       "createdAt": "2026-11-01T19:27:53Z",
@@ -263,7 +270,7 @@
       "openIssues": 0,
       "license": "MIT",
       "homepage": "",
-      "watchers": 2,
+      "watchers": 3,
       "hasPages": false,
       "languages": {
         "TypeScript": 92701,
@@ -273,6 +280,61 @@
       },
       "commits": 99,
       "readmeImage": "https://github.com/user-attachments/assets/58e48262-e10c-45ba-8a91-2a9624575e91"
+    },
+    {
+      "name": "auto-issuez",
+      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T13:48:32Z",
+      "pushedAt": "2026-11-30T14:13:31Z",
+      "url": "https://github.com/brgjr10/auto-issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 207,
+      "openIssues": 22,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/auto-issuez/",
+      "watchers": 1,
+      "hasPages": true,
+      "languages": {
+        "HTML": 270886,
+        "Python": 183794,
+        "Shell": 3241
+      },
+      "commits": 22,
+      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
+    },
+    {
+      "name": "radio-camera-bridge",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-26T00:47:51Z",
+      "pushedAt": "2026-11-26T01:01:45Z",
+      "url": "https://github.com/brgjr10/radio-camera-bridge",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 4,
+      "openIssues": 0,
+      "license": "",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 5820,
+        "CSS": 675,
+        "HTML": 596,
+        "Dockerfile": 96
+      },
+      "commits": 2,
+      "readmeImage": ""
     },
     {
       "name": "radioapp",
@@ -301,6 +363,38 @@
       },
       "commits": 33,
       "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
+    },
+    {
+      "name": "kvistcode",
+      "description": "Command center for AI coding agents: Claude, ChatGPT (Codex) and Grok side by side in one cross-platform desktop app.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-25T07:51:23Z",
+      "pushedAt": "2026-11-25T21:23:17Z",
+      "url": "https://github.com/brgjr10/kvistcode",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 16295,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "https://kvistcode.com",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 4980306,
+        "Rust": 3798086,
+        "Python": 87472,
+        "CSS": 79047,
+        "JavaScript": 34228,
+        "HTML": 3055,
+        "NSIS": 2544,
+        "Shell": 1548
+      },
+      "commits": 0,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
       "name": "Zima-MCP",
@@ -387,33 +481,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
-      "name": "auto-issuez",
-      "description": "",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-11-30T05:57:21Z",
-      "url": "https://github.com/brgjr10/auto-issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 222,
-      "openIssues": 22,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/auto-issuez/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 270886,
-        "Python": 183794,
-        "Shell": 3241
-      },
-      "commits": 20,
-      "readmeImage": ""
-    },
-    {
       "name": "brgjr10",
       "description": "GitHub Profile README",
       "language": "HTML",
@@ -421,84 +488,24 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-11-29T20:25:15Z",
+      "pushedAt": "2026-11-30T07:56:18Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 900,
+      "size": 904,
       "openIssues": 15,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 192443,
+        "HTML": 192442,
         "JavaScript": 69620,
         "PowerShell": 202
       },
       "commits": 26,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
-    },
-    {
-      "name": "radio-camera-bridge",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-26T00:47:51Z",
-      "pushedAt": "2026-11-26T01:01:45Z",
-      "url": "https://github.com/brgjr10/radio-camera-bridge",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 4,
-      "openIssues": 0,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 5820,
-        "CSS": 675,
-        "HTML": 596,
-        "Dockerfile": 96
-      },
-      "commits": 2,
-      "readmeImage": ""
-    },
-    {
-      "name": "kvistcode",
-      "description": "Command center for AI coding agents: Claude, ChatGPT (Codex) and Grok side by side in one cross-platform desktop app.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-25T07:51:23Z",
-      "pushedAt": "2026-11-25T21:23:17Z",
-      "url": "https://github.com/brgjr10/kvistcode",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 16295,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "https://kvistcode.com",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 4980306,
-        "Rust": 3798086,
-        "Python": 87472,
-        "CSS": 79047,
-        "JavaScript": 34228,
-        "HTML": 3055,
-        "NSIS": 2544,
-        "Shell": 1548
-      },
-      "commits": 0,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
       "name": "kaleidosync",
