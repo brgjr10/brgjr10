@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:49:23.212Z",
+  "generatedAt": "2026-12-02T02:04:18.129Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -11,14 +11,14 @@
     "blog": "https://brgjr10.github.io/brgjr10/",
     "avatar": "https://avatars.githubusercontent.com/u/232129234?v=4",
     "createdAt": "2025-09-13T23:57:15Z",
-    "followers": 1,
+    "followers": 2,
     "following": 6,
     "publicRepos": 41
   },
   "totals": {
     "publicRepos": 41,
     "ownedRepos": 41,
-    "commits": 880,
+    "commits": 1013,
     "stars": 10,
     "starRepos": [
       "watson-osint-linux",
@@ -31,36 +31,36 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-11-30T14:13:31Z",
-    "activeThisMonth": 0,
+    "lastPush": "2026-12-02T01:36:28Z",
+    "activeThisMonth": 133,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 26537183,
-      "pct": 64
+      "bytes": 27151539,
+      "pct": 64.5
     },
     {
       "name": "TypeScript",
       "bytes": 5521593,
-      "pct": 13.3
+      "pct": 13.1
     },
     {
       "name": "Rust",
       "bytes": 3814623,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "JavaScript",
       "bytes": 3171229,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "Python",
-      "bytes": 1691725,
-      "pct": 4.1
+      "bytes": 1675430,
+      "pct": 4
     },
     {
       "name": "CSS",
@@ -121,68 +121,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-18",
+        "end": "2026-08-19",
         "count": 0
       },
       {
-        "end": "2026-08-25",
+        "end": "2026-08-26",
         "count": 93
       },
       {
-        "end": "2026-09-01",
+        "end": "2026-09-02",
         "count": 6
       },
       {
-        "end": "2026-09-08",
+        "end": "2026-09-09",
         "count": 0
       },
       {
-        "end": "2026-09-15",
+        "end": "2026-09-16",
         "count": 0
       },
       {
-        "end": "2026-09-22",
+        "end": "2026-09-23",
         "count": 0
       },
       {
-        "end": "2026-09-29",
-        "count": 42
+        "end": "2026-09-30",
+        "count": 53
       },
       {
-        "end": "2026-10-06",
-        "count": 152
+        "end": "2026-10-07",
+        "count": 145
       },
       {
-        "end": "2026-10-13",
-        "count": 44
+        "end": "2026-10-14",
+        "count": 89
       },
       {
-        "end": "2026-10-20",
-        "count": 69
+        "end": "2026-10-21",
+        "count": 25
       },
       {
-        "end": "2026-10-27",
-        "count": 39
+        "end": "2026-10-28",
+        "count": 34
       },
       {
-        "end": "2026-11-03",
+        "end": "2026-11-04",
         "count": 79
       },
       {
-        "end": "2026-11-10",
-        "count": 0
+        "end": "2026-11-11",
+        "count": 48
       },
       {
-        "end": "2026-11-17",
-        "count": 136
+        "end": "2026-11-18",
+        "count": 90
       },
       {
-        "end": "2026-11-24",
-        "count": 23
+        "end": "2026-11-25",
+        "count": 21
       },
       {
-        "end": "2026-12-01",
-        "count": 26
+        "end": "2026-12-02",
+        "count": 159
       }
     ],
     "months": [
@@ -228,11 +228,11 @@
       },
       {
         "month": "2026-07",
-        "count": 34
+        "count": 0
       },
       {
         "month": "2026-08",
-        "count": 142
+        "count": 0
       },
       {
         "month": "2026-09",
@@ -248,7 +248,7 @@
       },
       {
         "month": "2026-12",
-        "count": 0
+        "count": 133
       }
     ]
   },
@@ -289,23 +289,23 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-11-30T14:13:31Z",
+      "pushedAt": "2026-12-02T01:36:28Z",
       "url": "https://github.com/brgjr10/auto-issuez",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 207,
-      "openIssues": 22,
+      "size": 343,
+      "openIssues": 5,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/auto-issuez/",
       "watchers": 1,
       "hasPages": true,
       "languages": {
-        "HTML": 270886,
+        "HTML": 884984,
         "Python": 183794,
         "Shell": 3241
       },
-      "commits": 22,
+      "commits": 24,
       "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
     },
     {
@@ -481,6 +481,226 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
+      "name": "dispo-deals",
+      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-12T13:54:20Z",
+      "pushedAt": "2026-12-01T21:14:35Z",
+      "url": "https://github.com/brgjr10/dispo-deals",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 3555,
+      "openIssues": 57,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 760576,
+        "HTML": 291711,
+        "Dockerfile": 1031
+      },
+      "commits": 86,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
+    },
+    {
+      "name": "kilo-config-management",
+      "description": "Desktop GUI for managing Kilo Code's MCP servers, skills, and permissions. ",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-11T03:11:51Z",
+      "pushedAt": "2026-12-01T21:14:30Z",
+      "url": "https://github.com/brgjr10/kilo-config-management",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 10426,
+      "openIssues": 16,
+      "license": "",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 64633,
+        "Shell": 88
+      },
+      "commits": 61,
+      "readmeImage": "https://github.com/user-attachments/assets/277b7790-4c88-4987-8808-8b7355cb038a"
+    },
+    {
+      "name": "plane-tracker",
+      "description": "Plane Tracker is an flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-09T08:06:30Z",
+      "pushedAt": "2026-12-01T21:14:25Z",
+      "url": "https://github.com/brgjr10/plane-tracker",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 160155,
+      "openIssues": 0,
+      "license": "",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 192508,
+        "SCSS": 33577,
+        "HTML": 17941,
+        "Python": 17591,
+        "Dockerfile": 525
+      },
+      "commits": 82,
+      "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
+    },
+    {
+      "name": "youtube-deskop",
+      "description": "A native YouTube player for Windows & Linux built on Electron, wrapped in an iOS 27 Liquid Glass interface.",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T18:37:02Z",
+      "pushedAt": "2026-12-01T21:14:21Z",
+      "url": "https://github.com/brgjr10/youtube-deskop",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 345,
+      "openIssues": 19,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "CSS": 69464,
+        "JavaScript": 52553,
+        "Python": 17259,
+        "HTML": 2521
+      },
+      "commits": 55,
+      "readmeImage": "https://github.com/user-attachments/assets/446209c0-cef3-4105-8cd4-fcf88c6c2dd6"
+    },
+    {
+      "name": "PatrolTube",
+      "description": "FastAPI + yt-dlp web app for searching and displaying Ohio police bodycam and dashcam videos from YouTube. Deployed via Docker at port 8001.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-01T23:23:08Z",
+      "pushedAt": "2026-12-01T21:14:16Z",
+      "url": "https://github.com/brgjr10/PatrolTube",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 985,
+      "openIssues": 19,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 80619,
+        "HTML": 29583,
+        "CSS": 11971,
+        "JavaScript": 4884,
+        "Dockerfile": 1309
+      },
+      "commits": 38,
+      "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
+    },
+    {
+      "name": "SpotifyConnectLocal",
+      "description": "Script to authenticate with Spotify locally and build playlists from a song list.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:41Z",
+      "pushedAt": "2026-12-01T21:14:11Z",
+      "url": "https://github.com/brgjr10/SpotifyConnectLocal",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 23,
+      "openIssues": 8,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 1697
+      },
+      "commits": 22,
+      "readmeImage": "https://github.com/user-attachments/assets/ea975f43-8a25-468d-b5f0-5da5209552b5"
+    },
+    {
+      "name": "daily-recap-bot",
+      "description": "Automated daily recap of your coding activity, posted to Discord. ",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T13:53:56Z",
+      "pushedAt": "2026-12-01T21:14:05Z",
+      "url": "https://github.com/brgjr10/daily-recap-bot",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 39,
+      "openIssues": 11,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 30544,
+        "Python": 9158,
+        "PowerShell": 1483
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
+    },
+    {
+      "name": "drawpyo",
+      "description": "Visual project planning and diagramming tool built with Electron, React, and Konva",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-23T15:12:31Z",
+      "pushedAt": "2026-12-01T21:14:01Z",
+      "url": "https://github.com/brgjr10/drawpyo",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 320,
+      "openIssues": 33,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 108222,
+        "Python": 52617,
+        "CSS": 4660,
+        "PowerShell": 619,
+        "HTML": 294
+      },
+      "commits": 68,
+      "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
+    },
+    {
       "name": "brgjr10",
       "description": "GitHub Profile README",
       "language": "HTML",
@@ -488,19 +708,19 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-11-30T07:56:18Z",
+      "pushedAt": "2026-12-01T01:49:24Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 904,
+      "size": 908,
       "openIssues": 15,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 192442,
+        "HTML": 192700,
         "JavaScript": 69620,
         "PowerShell": 202
       },
@@ -543,89 +763,6 @@
       },
       "commits": 111,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
-    },
-    {
-      "name": "kilo-config-management",
-      "description": "Desktop GUI for managing Kilo Code's MCP servers, skills, and permissions. ",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-11T03:11:51Z",
-      "pushedAt": "2026-11-11T21:19:52Z",
-      "url": "https://github.com/brgjr10/kilo-config-management",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 10433,
-      "openIssues": 0,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 64660,
-        "Shell": 88
-      },
-      "commits": 43,
-      "readmeImage": "https://github.com/user-attachments/assets/277b7790-4c88-4987-8808-8b7355cb038a"
-    },
-    {
-      "name": "plane-tracker",
-      "description": "Plane Tracker is an flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-09T08:06:30Z",
-      "pushedAt": "2026-11-11T06:15:52Z",
-      "url": "https://github.com/brgjr10/plane-tracker",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 160133,
-      "openIssues": 0,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 192508,
-        "SCSS": 33577,
-        "HTML": 17941,
-        "Python": 17686,
-        "Dockerfile": 525
-      },
-      "commits": 63,
-      "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
-    },
-    {
-      "name": "youtube-deskop",
-      "description": "A native YouTube player for Windows & Linux built on Electron, wrapped in an iOS 27 Liquid Glass interface.",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T18:37:02Z",
-      "pushedAt": "2026-11-11T03:04:22Z",
-      "url": "https://github.com/brgjr10/youtube-deskop",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 381,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "CSS": 69464,
-        "JavaScript": 52553,
-        "Python": 17269,
-        "HTML": 2521
-      },
-      "commits": 36,
-      "readmeImage": "https://github.com/user-attachments/assets/446209c0-cef3-4105-8cd4-fcf88c6c2dd6"
     },
     {
       "name": "coil-calculator",
@@ -767,33 +904,6 @@
       "readmeImage": ""
     },
     {
-      "name": "dispo-deals",
-      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-10-20T23:10:44Z",
-      "url": "https://github.com/brgjr10/dispo-deals",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 4849,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 776552,
-        "HTML": 291711,
-        "Dockerfile": 1031
-      },
-      "commits": 68,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
-    },
-    {
       "name": "ez-resolution-changer",
       "description": "Host Resolution Matching for Moonlight Streaming",
       "language": "PowerShell",
@@ -898,35 +1008,6 @@
       "readmeImage": ""
     },
     {
-      "name": "drawpyo",
-      "description": "Visual project planning and diagramming tool built with Electron, React, and Konva",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-23T15:12:31Z",
-      "pushedAt": "2026-10-06T01:41:34Z",
-      "url": "https://github.com/brgjr10/drawpyo",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 454,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 108222,
-        "Python": 52774,
-        "CSS": 4660,
-        "PowerShell": 619,
-        "HTML": 294
-      },
-      "commits": 49,
-      "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
-    },
-    {
       "name": "kilo-agent-mgr",
       "description": "A reskinned dashboard for Kilo Code that shows every agent working right now side by side, plus the subagent task tree and overall task completion.",
       "language": "HTML",
@@ -1010,33 +1091,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/897889c6-def8-420c-86de-46f867016ff9"
     },
     {
-      "name": "daily-recap-bot",
-      "description": "Automated daily recap of your coding activity, posted to Discord. ",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T13:53:56Z",
-      "pushedAt": "2026-10-05T17:54:39Z",
-      "url": "https://github.com/brgjr10/daily-recap-bot",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 30,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 30544,
-        "Python": 9181,
-        "PowerShell": 1483
-      },
-      "commits": 7,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
-    },
-    {
       "name": "pit-tv",
       "description": "A single-page archive for live concert video. Browse it four ways, and just press play.",
       "language": "JavaScript",
@@ -1090,60 +1144,6 @@
       },
       "commits": 99,
       "readmeImage": "https://github.com/user-attachments/assets/4d49cb6f-e254-4094-8f88-fba4151cf736"
-    },
-    {
-      "name": "PatrolTube",
-      "description": "FastAPI + yt-dlp web app for searching and displaying Ohio police bodycam and dashcam videos from YouTube. Deployed via Docker at port 8001.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-01T23:23:08Z",
-      "pushedAt": "2026-10-04T16:28:05Z",
-      "url": "https://github.com/brgjr10/PatrolTube",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 970,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 80627,
-        "HTML": 29583,
-        "CSS": 11971,
-        "JavaScript": 4884,
-        "Dockerfile": 1309
-      },
-      "commits": 19,
-      "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
-    },
-    {
-      "name": "SpotifyConnectLocal",
-      "description": "Script to authenticate with Spotify locally and build playlists from a song list.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:41Z",
-      "pushedAt": "2026-10-04T16:25:38Z",
-      "url": "https://github.com/brgjr10/SpotifyConnectLocal",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 7,
-      "openIssues": 1,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 1696
-      },
-      "commits": 3,
-      "readmeImage": "https://github.com/user-attachments/assets/ea975f43-8a25-468d-b5f0-5da5209552b5"
     },
     {
       "name": "DeadVisionAi",
