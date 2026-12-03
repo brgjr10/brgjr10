@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:04:18.129Z",
+  "generatedAt": "2026-12-03T07:00:14.969Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -13,54 +13,55 @@
     "createdAt": "2025-09-13T23:57:15Z",
     "followers": 2,
     "following": 6,
-    "publicRepos": 41
+    "publicRepos": 42
   },
   "totals": {
-    "publicRepos": 41,
-    "ownedRepos": 41,
-    "commits": 1013,
-    "stars": 10,
+    "publicRepos": 42,
+    "ownedRepos": 42,
+    "commits": 1055,
+    "stars": 11,
     "starRepos": [
       "watson-osint-linux",
+      "Zima-MCP",
+      "radioapp",
+      "custom-dashboard",
+      "fixer",
       "auto-issuez",
       "radio-camera-bridge",
-      "radioapp",
       "kvistcode",
-      "Zima-MCP",
-      "satellite-app",
-      "custom-dashboard"
+      "satellite-app"
     ],
     "languages": 16,
-    "lastPush": "2026-12-02T01:36:28Z",
-    "activeThisMonth": 133,
+    "lastPush": "2026-12-03T03:06:24Z",
+    "activeThisMonth": 162,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27151539,
-      "pct": 64.5
+      "bytes": 27238021,
+      "pct": 64.4
     },
     {
       "name": "TypeScript",
-      "bytes": 5521593,
-      "pct": 13.1
+      "bytes": 5522904,
+      "pct": 13
     },
     {
       "name": "Rust",
       "bytes": 3814623,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "JavaScript",
-      "bytes": 3171229,
+      "bytes": 3183811,
       "pct": 7.5
     },
     {
       "name": "Python",
-      "bytes": 1675430,
-      "pct": 4
+      "bytes": 1811581,
+      "pct": 4.3
     },
     {
       "name": "CSS",
@@ -88,13 +89,13 @@
       "pct": 0.1
     },
     {
-      "name": "Swift",
-      "bytes": 13546,
+      "name": "Dockerfile",
+      "bytes": 14687,
       "pct": 0
     },
     {
-      "name": "Dockerfile",
-      "bytes": 13328,
+      "name": "Swift",
+      "bytes": 13546,
       "pct": 0
     },
     {
@@ -121,68 +122,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-19",
+        "end": "2026-08-20",
         "count": 0
       },
       {
-        "end": "2026-08-26",
+        "end": "2026-08-27",
         "count": 93
       },
       {
-        "end": "2026-09-02",
+        "end": "2026-09-03",
         "count": 6
       },
       {
-        "end": "2026-09-09",
+        "end": "2026-09-10",
         "count": 0
       },
       {
-        "end": "2026-09-16",
+        "end": "2026-09-17",
         "count": 0
       },
       {
-        "end": "2026-09-23",
+        "end": "2026-09-24",
         "count": 0
       },
       {
-        "end": "2026-09-30",
-        "count": 53
+        "end": "2026-10-01",
+        "count": 107
       },
       {
-        "end": "2026-10-07",
-        "count": 145
+        "end": "2026-10-08",
+        "count": 92
       },
       {
-        "end": "2026-10-14",
-        "count": 89
+        "end": "2026-10-15",
+        "count": 88
       },
       {
-        "end": "2026-10-21",
+        "end": "2026-10-22",
         "count": 25
       },
       {
-        "end": "2026-10-28",
+        "end": "2026-10-29",
         "count": 34
       },
       {
-        "end": "2026-11-04",
+        "end": "2026-11-05",
         "count": 79
       },
       {
-        "end": "2026-11-11",
+        "end": "2026-11-12",
         "count": 48
       },
       {
-        "end": "2026-11-18",
-        "count": 90
+        "end": "2026-11-19",
+        "count": 105
       },
       {
-        "end": "2026-11-25",
-        "count": 21
+        "end": "2026-11-26",
+        "count": 10
       },
       {
-        "end": "2026-12-02",
-        "count": 159
+        "end": "2026-12-03",
+        "count": 197
       }
     ],
     "months": [
@@ -228,7 +229,7 @@
       },
       {
         "month": "2026-07",
-        "count": 0
+        "count": 34
       },
       {
         "month": "2026-08",
@@ -236,7 +237,7 @@
       },
       {
         "month": "2026-09",
-        "count": 53
+        "count": 0
       },
       {
         "month": "2026-10",
@@ -244,11 +245,11 @@
       },
       {
         "month": "2026-11",
-        "count": 264
+        "count": 277
       },
       {
         "month": "2026-12",
-        "count": 133
+        "count": 162
       }
     ]
   },
@@ -282,6 +283,118 @@
       "readmeImage": "https://github.com/user-attachments/assets/58e48262-e10c-45ba-8a91-2a9624575e91"
     },
     {
+      "name": "Zima-MCP",
+      "description": "Zima Terminal MCP — MCP server providing SSH terminal access to ZimaOS.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:52Z",
+      "pushedAt": "2026-12-03T01:14:06Z",
+      "url": "https://github.com/brgjr10/Zima-MCP",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 13387,
+      "openIssues": 16,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 22458,
+        "HTML": 5716,
+        "CSS": 4404,
+        "Dockerfile": 310
+      },
+      "commits": 11,
+      "readmeImage": "https://github.com/user-attachments/assets/320b91ce-f93e-4bd5-988b-400dd20e1248"
+    },
+    {
+      "name": "radioapp",
+      "description": "OpenMHz radio scanner activity monitor and audio streaming app. Built for trunked radio systems with talkgroup filtering, history browsing, map plotting, and Web Audio EQ.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:37Z",
+      "pushedAt": "2026-12-03T01:12:01Z",
+      "url": "https://github.com/brgjr10/radioapp",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 272,
+      "openIssues": 13,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 199053,
+        "CSS": 19755,
+        "HTML": 6829,
+        "Dockerfile": 775
+      },
+      "commits": 35,
+      "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
+    },
+    {
+      "name": "custom-dashboard",
+      "description": "Home server dashboard with modular widgets",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-19T14:04:42Z",
+      "pushedAt": "2026-12-02T19:10:14Z",
+      "url": "https://github.com/brgjr10/custom-dashboard",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 120,
+      "openIssues": 29,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 169866,
+        "CSS": 35828,
+        "HTML": 20760,
+        "Python": 13905,
+        "Dockerfile": 515
+      },
+      "commits": 7,
+      "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
+    },
+    {
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-02T10:49:34Z",
+      "url": "https://github.com/brgjr10/fixer",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 143,
+      "openIssues": 22,
+      "license": "",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "HTML": 86467,
+        "Python": 81513,
+        "Dockerfile": 1106
+      },
+      "commits": 36,
+      "readmeImage": ""
+    },
+    {
       "name": "auto-issuez",
       "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
       "language": "HTML",
@@ -294,7 +407,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 343,
+      "size": 365,
       "openIssues": 5,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/auto-issuez/",
@@ -302,7 +415,7 @@
       "hasPages": true,
       "languages": {
         "HTML": 884984,
-        "Python": 183794,
+        "Python": 224227,
         "Shell": 3241
       },
       "commits": 24,
@@ -322,7 +435,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 4,
-      "openIssues": 0,
+      "openIssues": 8,
       "license": "",
       "homepage": "",
       "watchers": 1,
@@ -335,34 +448,6 @@
       },
       "commits": 2,
       "readmeImage": ""
-    },
-    {
-      "name": "radioapp",
-      "description": "OpenMHz radio scanner activity monitor and audio streaming app. Built for trunked radio systems with talkgroup filtering, history browsing, map plotting, and Web Audio EQ.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:37Z",
-      "pushedAt": "2026-11-26T00:52:45Z",
-      "url": "https://github.com/brgjr10/radioapp",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 270,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 199207,
-        "CSS": 19755,
-        "HTML": 6829,
-        "Dockerfile": 775
-      },
-      "commits": 33,
-      "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
     },
     {
       "name": "kvistcode",
@@ -397,34 +482,6 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
-      "name": "Zima-MCP",
-      "description": "Zima Terminal MCP — MCP server providing SSH terminal access to ZimaOS.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:52Z",
-      "pushedAt": "2026-11-02T20:50:25Z",
-      "url": "https://github.com/brgjr10/Zima-MCP",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 13382,
-      "openIssues": 1,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 21147,
-        "HTML": 5716,
-        "CSS": 4404,
-        "Dockerfile": 310
-      },
-      "commits": 9,
-      "readmeImage": "https://github.com/user-attachments/assets/320b91ce-f93e-4bd5-988b-400dd20e1248"
-    },
-    {
       "name": "satellite-app",
       "description": "A futuristic 3D globe visualization combining live traffic cameras, CCTV feeds, Flock ALPR locations, police tracking, and crime data.",
       "language": "CSS",
@@ -438,7 +495,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 4226,
-      "openIssues": 0,
+      "openIssues": 10,
       "license": "MIT",
       "homepage": "",
       "watchers": 1,
@@ -453,32 +510,93 @@
       "readmeImage": "https://github.com/user-attachments/assets/33334040-4f91-4abf-a993-2cd520e10bfc"
     },
     {
-      "name": "custom-dashboard",
-      "description": "Home server dashboard with modular widgets",
+      "name": "kaleidosync",
+      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
       "language": "JavaScript",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-19T14:04:42Z",
-      "pushedAt": "2026-10-04T16:24:07Z",
-      "url": "https://github.com/brgjr10/custom-dashboard",
+      "topics": [
+        "audio-visualization",
+        "javascript",
+        "music-visualizer",
+        "spotify",
+        "threejs",
+        "webgl"
+      ],
+      "createdAt": "2026-11-16T05:20:26Z",
+      "pushedAt": "2026-12-03T03:06:24Z",
+      "url": "https://github.com/brgjr10/kaleidosync",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 87,
-      "openIssues": 3,
+      "size": 22902,
+      "openIssues": 29,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/kaleidosync/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "JavaScript": 1130919,
+        "HTML": 174080,
+        "C": 24989,
+        "Swift": 13546,
+        "PowerShell": 7052,
+        "Shell": 1257
+      },
+      "commits": 111,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+    },
+    {
+      "name": "SpotifyConnectLocal",
+      "description": "Script to authenticate with Spotify locally and build playlists from a song list.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:41Z",
+      "pushedAt": "2026-12-03T01:40:58Z",
+      "url": "https://github.com/brgjr10/SpotifyConnectLocal",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 24,
+      "openIssues": 7,
       "license": "MIT",
       "homepage": "",
-      "watchers": 1,
+      "watchers": 0,
       "hasPages": false,
       "languages": {
-        "JavaScript": 157130,
-        "CSS": 35828,
-        "HTML": 20760,
-        "Dockerfile": 262
+        "Python": 1997
       },
-      "commits": 6,
-      "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
+      "commits": 23,
+      "readmeImage": "https://github.com/user-attachments/assets/ea975f43-8a25-468d-b5f0-5da5209552b5"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-02T02:04:19Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 969,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 192715,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "dispo-deals",
@@ -494,7 +612,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 3555,
-      "openIssues": 57,
+      "openIssues": 15,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -521,7 +639,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 10426,
-      "openIssues": 16,
+      "openIssues": 11,
       "license": "",
       "homepage": "",
       "watchers": 0,
@@ -576,7 +694,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 345,
-      "openIssues": 19,
+      "openIssues": 13,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -604,7 +722,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 985,
-      "openIssues": 19,
+      "openIssues": 8,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -620,31 +738,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
     },
     {
-      "name": "SpotifyConnectLocal",
-      "description": "Script to authenticate with Spotify locally and build playlists from a song list.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:41Z",
-      "pushedAt": "2026-12-01T21:14:11Z",
-      "url": "https://github.com/brgjr10/SpotifyConnectLocal",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 23,
-      "openIssues": 8,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 1697
-      },
-      "commits": 22,
-      "readmeImage": "https://github.com/user-attachments/assets/ea975f43-8a25-468d-b5f0-5da5209552b5"
-    },
-    {
       "name": "daily-recap-bot",
       "description": "Automated daily recap of your coding activity, posted to Discord. ",
       "language": "JavaScript",
@@ -658,7 +751,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 39,
-      "openIssues": 11,
+      "openIssues": 4,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -685,7 +778,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 320,
-      "openIssues": 33,
+      "openIssues": 8,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -701,70 +794,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
     },
     {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-01T01:49:24Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 908,
-      "openIssues": 15,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 192700,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
-    },
-    {
-      "name": "kaleidosync",
-      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "audio-visualization",
-        "javascript",
-        "music-visualizer",
-        "spotify",
-        "threejs",
-        "webgl"
-      ],
-      "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-11-20T00:38:15Z",
-      "url": "https://github.com/brgjr10/kaleidosync",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 23151,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/kaleidosync/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "JavaScript": 1130919,
-        "HTML": 174080,
-        "C": 24989,
-        "Swift": 13546,
-        "PowerShell": 7052,
-        "Shell": 1257
-      },
-      "commits": 111,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
-    },
-    {
       "name": "coil-calculator",
       "description": "Coil Calculator with extensive testing scaffolding.",
       "language": "HTML",
@@ -778,7 +807,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 47239,
-      "openIssues": 0,
+      "openIssues": 10,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -805,7 +834,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 599,
-      "openIssues": 0,
+      "openIssues": 9,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -835,7 +864,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 305,
-      "openIssues": 0,
+      "openIssues": 7,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/issuez/",
       "watchers": 0,
@@ -863,7 +892,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 68810,
-      "openIssues": 0,
+      "openIssues": 9,
       "license": "",
       "homepage": "",
       "watchers": 0,
@@ -892,7 +921,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 76,
-      "openIssues": 0,
+      "openIssues": 7,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -1021,7 +1050,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 314,
-      "openIssues": 0,
+      "openIssues": 13,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -1049,7 +1078,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 385,
-      "openIssues": 0,
+      "openIssues": 6,
       "license": "",
       "homepage": "",
       "watchers": 0,
@@ -1077,7 +1106,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 62,
-      "openIssues": 0,
+      "openIssues": 9,
       "license": "MIT",
       "homepage": "https://map.sparrowmap.com/",
       "watchers": 0,
@@ -1104,7 +1133,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 17557,
-      "openIssues": 0,
+      "openIssues": 13,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -1132,7 +1161,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 544,
-      "openIssues": 0,
+      "openIssues": 8,
       "license": "MIT",
       "homepage": "https://watch-later-sigma.vercel.app",
       "watchers": 0,
@@ -1267,7 +1296,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 27,
-      "openIssues": 0,
+      "openIssues": 10,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -1377,7 +1406,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 9529,
-      "openIssues": 1,
+      "openIssues": 9,
       "license": "",
       "homepage": "https://brgjr10.github.io/",
       "watchers": 0,
