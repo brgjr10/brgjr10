@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:00:14.969Z",
+  "generatedAt": "2026-12-04T07:48:18.749Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,30 +18,30 @@
   "totals": {
     "publicRepos": 42,
     "ownedRepos": 42,
-    "commits": 1055,
+    "commits": 1078,
     "stars": 11,
     "starRepos": [
       "watson-osint-linux",
-      "Zima-MCP",
-      "radioapp",
-      "custom-dashboard",
       "fixer",
       "auto-issuez",
+      "custom-dashboard",
+      "Zima-MCP",
+      "radioapp",
       "radio-camera-bridge",
       "kvistcode",
       "satellite-app"
     ],
     "languages": 16,
-    "lastPush": "2026-12-03T03:06:24Z",
-    "activeThisMonth": 162,
+    "lastPush": "2026-12-04T02:08:27Z",
+    "activeThisMonth": 185,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27238021,
-      "pct": 64.4
+      "bytes": 27229522,
+      "pct": 64.3
     },
     {
       "name": "TypeScript",
@@ -55,17 +55,17 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 3183811,
+      "bytes": 3189407,
       "pct": 7.5
     },
     {
       "name": "Python",
-      "bytes": 1811581,
+      "bytes": 1817826,
       "pct": 4.3
     },
     {
       "name": "CSS",
-      "bytes": 533247,
+      "bytes": 533955,
       "pct": 1.3
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 14687,
+      "bytes": 15524,
       "pct": 0
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 6410,
+      "bytes": 7723,
       "pct": 0
     },
     {
@@ -122,68 +122,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-20",
+        "end": "2026-08-21",
         "count": 0
       },
       {
-        "end": "2026-08-27",
-        "count": 93
+        "end": "2026-08-28",
+        "count": 99
       },
       {
-        "end": "2026-09-03",
-        "count": 6
-      },
-      {
-        "end": "2026-09-10",
+        "end": "2026-09-04",
         "count": 0
       },
       {
-        "end": "2026-09-17",
+        "end": "2026-09-11",
         "count": 0
       },
       {
-        "end": "2026-09-24",
+        "end": "2026-09-18",
         "count": 0
       },
       {
-        "end": "2026-10-01",
+        "end": "2026-09-25",
+        "count": 0
+      },
+      {
+        "end": "2026-10-02",
         "count": 107
       },
       {
-        "end": "2026-10-08",
-        "count": 92
+        "end": "2026-10-09",
+        "count": 0
       },
       {
-        "end": "2026-10-15",
-        "count": 88
+        "end": "2026-10-16",
+        "count": 74
       },
       {
-        "end": "2026-10-22",
+        "end": "2026-10-23",
         "count": 25
       },
       {
-        "end": "2026-10-29",
+        "end": "2026-10-30",
         "count": 34
       },
       {
-        "end": "2026-11-05",
+        "end": "2026-11-06",
         "count": 79
       },
       {
-        "end": "2026-11-12",
+        "end": "2026-11-13",
         "count": 48
       },
       {
-        "end": "2026-11-19",
-        "count": 105
+        "end": "2026-11-20",
+        "count": 111
       },
       {
-        "end": "2026-11-26",
-        "count": 10
+        "end": "2026-11-27",
+        "count": 4
       },
       {
-        "end": "2026-12-03",
-        "count": 197
+        "end": "2026-12-04",
+        "count": 220
       }
     ],
     "months": [
@@ -233,11 +233,11 @@
       },
       {
         "month": "2026-08",
-        "count": 0
+        "count": 142
       },
       {
         "month": "2026-09",
-        "count": 0
+        "count": 53
       },
       {
         "month": "2026-10",
@@ -249,7 +249,7 @@
       },
       {
         "month": "2026-12",
-        "count": 162
+        "count": 185
       }
     ]
   },
@@ -281,6 +281,90 @@
       },
       "commits": 99,
       "readmeImage": "https://github.com/user-attachments/assets/58e48262-e10c-45ba-8a91-2a9624575e91"
+    },
+    {
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-04T02:08:27Z",
+      "url": "https://github.com/brgjr10/fixer",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 156,
+      "openIssues": 24,
+      "license": "",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "Python": 87116,
+        "HTML": 77462,
+        "Dockerfile": 1048
+      },
+      "commits": 45,
+      "readmeImage": ""
+    },
+    {
+      "name": "auto-issuez",
+      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T13:48:32Z",
+      "pushedAt": "2026-12-04T01:54:14Z",
+      "url": "https://github.com/brgjr10/auto-issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 198,
+      "openIssues": 7,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/auto-issuez/",
+      "watchers": 1,
+      "hasPages": true,
+      "languages": {
+        "HTML": 884984,
+        "Python": 224227,
+        "Shell": 4554,
+        "Dockerfile": 895
+      },
+      "commits": 32,
+      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
+    },
+    {
+      "name": "custom-dashboard",
+      "description": "Home server dashboard with modular widgets",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-19T14:04:42Z",
+      "pushedAt": "2026-12-04T00:30:10Z",
+      "url": "https://github.com/brgjr10/custom-dashboard",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 121,
+      "openIssues": 33,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 174617,
+        "CSS": 36536,
+        "HTML": 20760,
+        "Python": 14547,
+        "Dockerfile": 515
+      },
+      "commits": 9,
+      "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
       "name": "Zima-MCP",
@@ -337,89 +421,6 @@
       },
       "commits": 35,
       "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
-    },
-    {
-      "name": "custom-dashboard",
-      "description": "Home server dashboard with modular widgets",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-19T14:04:42Z",
-      "pushedAt": "2026-12-02T19:10:14Z",
-      "url": "https://github.com/brgjr10/custom-dashboard",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 120,
-      "openIssues": 29,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 169866,
-        "CSS": 35828,
-        "HTML": 20760,
-        "Python": 13905,
-        "Dockerfile": 515
-      },
-      "commits": 7,
-      "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
-    },
-    {
-      "name": "fixer",
-      "description": "Automatic fixer for issues created by on Github repos.",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T21:00:50Z",
-      "pushedAt": "2026-12-02T10:49:34Z",
-      "url": "https://github.com/brgjr10/fixer",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 143,
-      "openIssues": 22,
-      "license": "",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "HTML": 86467,
-        "Python": 81513,
-        "Dockerfile": 1106
-      },
-      "commits": 36,
-      "readmeImage": ""
-    },
-    {
-      "name": "auto-issuez",
-      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-12-02T01:36:28Z",
-      "url": "https://github.com/brgjr10/auto-issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 365,
-      "openIssues": 5,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/auto-issuez/",
-      "watchers": 1,
-      "hasPages": true,
-      "languages": {
-        "HTML": 884984,
-        "Python": 224227,
-        "Shell": 3241
-      },
-      "commits": 24,
-      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
     },
     {
       "name": "radio-camera-bridge",
@@ -510,6 +511,33 @@
       "readmeImage": "https://github.com/user-attachments/assets/33334040-4f91-4abf-a993-2cd520e10bfc"
     },
     {
+      "name": "dispo-deals",
+      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-12T13:54:20Z",
+      "pushedAt": "2026-12-04T00:40:22Z",
+      "url": "https://github.com/brgjr10/dispo-deals",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 3555,
+      "openIssues": 15,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 760576,
+        "HTML": 291711,
+        "Dockerfile": 1031
+      },
+      "commits": 86,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
+    },
+    {
       "name": "kaleidosync",
       "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
       "language": "JavaScript",
@@ -524,27 +552,54 @@
         "webgl"
       ],
       "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-03T03:06:24Z",
+      "pushedAt": "2026-12-04T00:38:25Z",
       "url": "https://github.com/brgjr10/kaleidosync",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 22902,
+      "size": 23114,
       "openIssues": 29,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/kaleidosync/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "JavaScript": 1130919,
+        "JavaScript": 1131764,
         "HTML": 174080,
         "C": 24989,
         "Swift": 13546,
         "PowerShell": 7052,
         "Shell": 1257
       },
-      "commits": 111,
+      "commits": 115,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-03T07:00:16Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 978,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 193221,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "SpotifyConnectLocal",
@@ -570,60 +625,6 @@
       },
       "commits": 23,
       "readmeImage": "https://github.com/user-attachments/assets/ea975f43-8a25-468d-b5f0-5da5209552b5"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-02T02:04:19Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 969,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 192715,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
-    },
-    {
-      "name": "dispo-deals",
-      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-12-01T21:14:35Z",
-      "url": "https://github.com/brgjr10/dispo-deals",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 3555,
-      "openIssues": 15,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 760576,
-        "HTML": 291711,
-        "Dockerfile": 1031
-      },
-      "commits": 86,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
     },
     {
       "name": "kilo-config-management",
@@ -694,7 +695,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 345,
-      "openIssues": 13,
+      "openIssues": 15,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -921,7 +922,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 76,
-      "openIssues": 7,
+      "openIssues": 8,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -1133,7 +1134,7 @@
       "archived": false,
       "defaultBranch": "master",
       "size": 17557,
-      "openIssues": 13,
+      "openIssues": 15,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
