@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:50:55.083Z",
+  "generatedAt": "2026-12-08T18:07:12.758Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,7 +18,7 @@
   "totals": {
     "publicRepos": 43,
     "ownedRepos": 43,
-    "commits": 1167,
+    "commits": 1175,
     "stars": 9,
     "starRepos": [
       "watson-osint-linux",
@@ -30,36 +30,36 @@
       "kvistcode"
     ],
     "languages": 16,
-    "lastPush": "2026-12-07T16:29:25Z",
-    "activeThisMonth": 274,
+    "lastPush": "2026-12-08T17:11:03Z",
+    "activeThisMonth": 282,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27982413,
-      "pct": 64.9
+      "bytes": 27985595,
+      "pct": 66.1
     },
     {
       "name": "TypeScript",
       "bytes": 5522904,
-      "pct": 12.8
+      "pct": 13.1
     },
     {
       "name": "Rust",
       "bytes": 3814623,
-      "pct": 8.8
+      "pct": 9
     },
     {
       "name": "JavaScript",
-      "bytes": 3213575,
-      "pct": 7.4
+      "bytes": 2389006,
+      "pct": 5.6
     },
     {
       "name": "Python",
       "bytes": 1817826,
-      "pct": 4.2
+      "pct": 4.3
     },
     {
       "name": "CSS",
@@ -181,7 +181,7 @@
       },
       {
         "end": "2026-12-08",
-        "count": 121
+        "count": 129
       }
     ],
     "months": [
@@ -247,7 +247,7 @@
       },
       {
         "month": "2026-12",
-        "count": 274
+        "count": 282
       }
     ]
   },
@@ -454,6 +454,70 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
+      "name": "kaleidosync",
+      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "audio-visualization",
+        "javascript",
+        "music-visualizer",
+        "spotify",
+        "threejs",
+        "webgl"
+      ],
+      "createdAt": "2026-11-16T05:20:26Z",
+      "pushedAt": "2026-12-08T17:11:03Z",
+      "url": "https://github.com/brgjr10/kaleidosync",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 23770,
+      "openIssues": 45,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/kaleidosync/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "JavaScript": 313358,
+        "HTML": 176771,
+        "C": 24989,
+        "Swift": 13546,
+        "PowerShell": 7052,
+        "Shell": 1257
+      },
+      "commits": 131,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-08T01:50:56Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 1182,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 193714,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
       "name": "clean-linux-system-root",
       "description": "Cleaner script for Linux Debian. ",
       "language": "Shell",
@@ -505,70 +569,6 @@
       },
       "commits": 33,
       "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
-    },
-    {
-      "name": "kaleidosync",
-      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "audio-visualization",
-        "javascript",
-        "music-visualizer",
-        "spotify",
-        "threejs",
-        "webgl"
-      ],
-      "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-07T14:25:41Z",
-      "url": "https://github.com/brgjr10/kaleidosync",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 23598,
-      "openIssues": 34,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/kaleidosync/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "JavaScript": 1137927,
-        "HTML": 174080,
-        "C": 24989,
-        "Swift": 13546,
-        "PowerShell": 7052,
-        "Shell": 1257
-      },
-      "commits": 123,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-07T07:51:05Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 1175,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 193223,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "drawpyo",
