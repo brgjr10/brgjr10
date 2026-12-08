@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:51:03.828Z",
+  "generatedAt": "2026-12-08T01:50:55.083Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -13,26 +13,24 @@
     "createdAt": "2025-09-13T23:57:15Z",
     "followers": 2,
     "following": 6,
-    "publicRepos": 42
+    "publicRepos": 43
   },
   "totals": {
-    "publicRepos": 42,
-    "ownedRepos": 42,
+    "publicRepos": 43,
+    "ownedRepos": 43,
     "commits": 1167,
-    "stars": 11,
+    "stars": 9,
     "starRepos": [
       "watson-osint-linux",
-      "fixer",
       "radioapp",
       "Zima-MCP",
       "satellite-app",
       "custom-dashboard",
-      "auto-issuez",
       "radio-camera-bridge",
       "kvistcode"
     ],
     "languages": 16,
-    "lastPush": "2026-12-07T06:44:14Z",
+    "lastPush": "2026-12-07T16:29:25Z",
     "activeThisMonth": 274,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
@@ -40,7 +38,7 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27982416,
+      "bytes": 27982413,
       "pct": 64.9
     },
     {
@@ -56,7 +54,7 @@
     {
       "name": "JavaScript",
       "bytes": 3213575,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "Python",
@@ -94,13 +92,13 @@
       "pct": 0
     },
     {
-      "name": "Swift",
-      "bytes": 13546,
+      "name": "Shell",
+      "bytes": 14007,
       "pct": 0
     },
     {
-      "name": "Shell",
-      "bytes": 7723,
+      "name": "Swift",
+      "bytes": 13546,
       "pct": 0
     },
     {
@@ -122,68 +120,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-24",
-        "count": 68
+        "end": "2026-08-25",
+        "count": 93
       },
       {
-        "end": "2026-08-31",
-        "count": 31
+        "end": "2026-09-01",
+        "count": 6
       },
       {
-        "end": "2026-09-07",
+        "end": "2026-09-08",
         "count": 0
       },
       {
-        "end": "2026-09-14",
+        "end": "2026-09-15",
         "count": 0
       },
       {
-        "end": "2026-09-21",
+        "end": "2026-09-22",
         "count": 0
       },
       {
-        "end": "2026-09-28",
-        "count": 23
+        "end": "2026-09-29",
+        "count": 42
       },
       {
-        "end": "2026-10-05",
-        "count": 155
+        "end": "2026-10-06",
+        "count": 152
       },
       {
-        "end": "2026-10-12",
-        "count": 51
+        "end": "2026-10-13",
+        "count": 44
       },
       {
-        "end": "2026-10-19",
-        "count": 63
+        "end": "2026-10-20",
+        "count": 69
       },
       {
-        "end": "2026-10-26",
-        "count": 54
-      },
-      {
-        "end": "2026-11-02",
-        "count": 79
-      },
-      {
-        "end": "2026-11-09",
-        "count": 0
-      },
-      {
-        "end": "2026-11-16",
-        "count": 80
-      },
-      {
-        "end": "2026-11-23",
-        "count": 79
-      },
-      {
-        "end": "2026-11-30",
+        "end": "2026-10-27",
         "count": 39
       },
       {
-        "end": "2026-12-07",
-        "count": 274
+        "end": "2026-11-03",
+        "count": 79
+      },
+      {
+        "end": "2026-11-10",
+        "count": 0
+      },
+      {
+        "end": "2026-11-17",
+        "count": 136
+      },
+      {
+        "end": "2026-11-24",
+        "count": 23
+      },
+      {
+        "end": "2026-12-01",
+        "count": 192
+      },
+      {
+        "end": "2026-12-08",
+        "count": 121
       }
     ],
     "months": [
@@ -229,11 +227,11 @@
       },
       {
         "month": "2026-07",
-        "count": 0
+        "count": 34
       },
       {
         "month": "2026-08",
-        "count": 0
+        "count": 142
       },
       {
         "month": "2026-09",
@@ -283,33 +281,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/58e48262-e10c-45ba-8a91-2a9624575e91"
     },
     {
-      "name": "fixer",
-      "description": "Automatic fixer for issues created by on Github repos.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T21:00:50Z",
-      "pushedAt": "2026-12-07T05:27:28Z",
-      "url": "https://github.com/brgjr10/fixer",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 174,
-      "openIssues": 36,
-      "license": "",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "Python": 87116,
-        "HTML": 77463,
-        "Dockerfile": 1036
-      },
-      "commits": 50,
-      "readmeImage": ""
-    },
-    {
       "name": "radioapp",
       "description": "OpenMHz radio scanner activity monitor and audio streaming app. Built for trunked radio systems with talkgroup filtering, history browsing, map plotting, and Web Audio EQ.",
       "language": "JavaScript",
@@ -351,7 +322,7 @@
       "archived": false,
       "defaultBranch": "main",
       "size": 13669,
-      "openIssues": 41,
+      "openIssues": 40,
       "license": "MIT",
       "homepage": "",
       "watchers": 1,
@@ -423,34 +394,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
-      "name": "auto-issuez",
-      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-12-06T06:39:39Z",
-      "url": "https://github.com/brgjr10/auto-issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 257,
-      "openIssues": 10,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": true,
-      "languages": {
-        "HTML": 1637872,
-        "Python": 224227,
-        "Shell": 4554,
-        "Dockerfile": 907
-      },
-      "commits": 33,
-      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
-    },
-    {
       "name": "radio-camera-bridge",
       "description": "",
       "language": "JavaScript",
@@ -511,6 +454,59 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
+      "name": "clean-linux-system-root",
+      "description": "Cleaner script for Linux Debian. ",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-07T14:53:02Z",
+      "pushedAt": "2026-12-07T16:29:25Z",
+      "url": "https://github.com/brgjr10/clean-linux-system-root",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 71,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/clean-linux-system-root/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "Shell": 6284
+      },
+      "commits": 5,
+      "readmeImage": ""
+    },
+    {
+      "name": "auto-issuez",
+      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T13:48:32Z",
+      "pushedAt": "2026-12-07T15:53:22Z",
+      "url": "https://github.com/brgjr10/auto-issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 259,
+      "openIssues": 10,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 1637872,
+        "Python": 224227,
+        "Shell": 4554,
+        "Dockerfile": 907
+      },
+      "commits": 33,
+      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
+    },
+    {
       "name": "kaleidosync",
       "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
       "language": "JavaScript",
@@ -525,13 +521,13 @@
         "webgl"
       ],
       "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-07T06:44:14Z",
+      "pushedAt": "2026-12-07T14:25:41Z",
       "url": "https://github.com/brgjr10/kaleidosync",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 23497,
-      "openIssues": 35,
+      "size": 23598,
+      "openIssues": 34,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/kaleidosync/",
       "watchers": 0,
@@ -546,6 +542,33 @@
       },
       "commits": 123,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-07T07:51:05Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 1175,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 193223,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "drawpyo",
@@ -575,6 +598,33 @@
       },
       "commits": 70,
       "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
+    },
+    {
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-07T05:27:28Z",
+      "url": "https://github.com/brgjr10/fixer",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 174,
+      "openIssues": 36,
+      "license": "",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 87116,
+        "HTML": 77463,
+        "Dockerfile": 1036
+      },
+      "commits": 50,
+      "readmeImage": ""
     },
     {
       "name": "youtube-deskop",
@@ -875,33 +925,6 @@
       },
       "commits": 70,
       "readmeImage": "https://github.com/user-attachments/assets/6859a83c-9541-4a38-939b-59ef5084809f"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-06T20:22:19Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 1114,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 193226,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "plane-tracker",
