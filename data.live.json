@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:39:37.939Z",
+  "generatedAt": "2026-12-09T20:37:44.850Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -38,15 +38,15 @@
       "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-08T23:50:13Z",
+    "lastPush": "2026-12-09T03:39:39Z",
     "activeThisMonth": 292,
-    "peakMonth": "2026-12",
-    "peakMonthCommits": 292
+    "peakMonth": "2026-10",
+    "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27985765,
+      "bytes": 27985914,
       "pct": 66.1
     },
     {
@@ -247,11 +247,11 @@
       },
       {
         "month": "2026-10",
-        "count": 0
+        "count": 293
       },
       {
         "month": "2026-11",
-        "count": 0
+        "count": 277
       },
       {
         "month": "2026-12",
@@ -684,8 +684,35 @@
       "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-09T03:39:39Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 1191,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 193862,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
       "name": "plane-tracker",
-      "description": "Plane Tracker is an flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
+      "description": "Plane Tracker is a flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
@@ -699,7 +726,7 @@
       "size": 160214,
       "openIssues": 0,
       "license": "",
-      "homepage": "",
+      "homepage": "https://brgjr10.github.io/plane-tracker/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
@@ -712,33 +739,6 @@
       },
       "commits": 82,
       "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-08T18:07:14Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 1185,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 193713,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "drawpyo",
