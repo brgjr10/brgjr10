@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:07:12.758Z",
+  "generatedAt": "2026-12-09T03:39:37.939Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,32 +18,40 @@
   "totals": {
     "publicRepos": 43,
     "ownedRepos": 43,
-    "commits": 1175,
-    "stars": 9,
+    "commits": 1185,
+    "stars": 17,
     "starRepos": [
       "watson-osint-linux",
+      "kaleidosync",
+      "clean-linux-system-root",
+      "auto-issuez",
+      "fixer",
       "radioapp",
+      "daily-recap-bot",
       "Zima-MCP",
       "satellite-app",
       "custom-dashboard",
       "radio-camera-bridge",
-      "kvistcode"
+      "kvistcode",
+      "ez-resolution-changer",
+      "git-helpers",
+      "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-08T17:11:03Z",
-    "activeThisMonth": 282,
-    "peakMonth": "2026-10",
-    "peakMonthCommits": 293
+    "lastPush": "2026-12-08T23:50:13Z",
+    "activeThisMonth": 292,
+    "peakMonth": "2026-12",
+    "peakMonthCommits": 292
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27985595,
+      "bytes": 27985765,
       "pct": 66.1
     },
     {
       "name": "TypeScript",
-      "bytes": 5522904,
+      "bytes": 5522922,
       "pct": 13.1
     },
     {
@@ -53,8 +61,8 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 2389006,
-      "pct": 5.6
+      "bytes": 2394350,
+      "pct": 5.7
     },
     {
       "name": "Python",
@@ -73,7 +81,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 35296,
+      "bytes": 34438,
       "pct": 0.1
     },
     {
@@ -120,68 +128,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-25",
+        "end": "2026-08-26",
         "count": 93
       },
       {
-        "end": "2026-09-01",
+        "end": "2026-09-02",
         "count": 6
       },
       {
-        "end": "2026-09-08",
+        "end": "2026-09-09",
         "count": 0
       },
       {
-        "end": "2026-09-15",
+        "end": "2026-09-16",
         "count": 0
       },
       {
-        "end": "2026-09-22",
+        "end": "2026-09-23",
         "count": 0
       },
       {
-        "end": "2026-09-29",
-        "count": 42
+        "end": "2026-09-30",
+        "count": 53
       },
       {
-        "end": "2026-10-06",
-        "count": 152
+        "end": "2026-10-07",
+        "count": 145
       },
       {
-        "end": "2026-10-13",
-        "count": 44
+        "end": "2026-10-14",
+        "count": 89
       },
       {
-        "end": "2026-10-20",
-        "count": 69
+        "end": "2026-10-21",
+        "count": 25
       },
       {
-        "end": "2026-10-27",
-        "count": 39
+        "end": "2026-10-28",
+        "count": 34
       },
       {
-        "end": "2026-11-03",
+        "end": "2026-11-04",
         "count": 79
       },
       {
-        "end": "2026-11-10",
-        "count": 0
+        "end": "2026-11-11",
+        "count": 48
       },
       {
-        "end": "2026-11-17",
-        "count": 136
+        "end": "2026-11-18",
+        "count": 90
       },
       {
-        "end": "2026-11-24",
-        "count": 23
+        "end": "2026-11-25",
+        "count": 21
       },
       {
-        "end": "2026-12-01",
-        "count": 192
+        "end": "2026-12-02",
+        "count": 200
       },
       {
-        "end": "2026-12-08",
-        "count": 129
+        "end": "2026-12-09",
+        "count": 131
       }
     ],
     "months": [
@@ -239,15 +247,15 @@
       },
       {
         "month": "2026-10",
-        "count": 293
+        "count": 0
       },
       {
         "month": "2026-11",
-        "count": 277
+        "count": 0
       },
       {
         "month": "2026-12",
-        "count": 282
+        "count": 292
       }
     ]
   },
@@ -281,6 +289,123 @@
       "readmeImage": "https://github.com/user-attachments/assets/58e48262-e10c-45ba-8a91-2a9624575e91"
     },
     {
+      "name": "kaleidosync",
+      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "audio-visualization",
+        "javascript",
+        "music-visualizer",
+        "spotify",
+        "threejs",
+        "webgl"
+      ],
+      "createdAt": "2026-11-16T05:20:26Z",
+      "pushedAt": "2026-12-08T18:52:30Z",
+      "url": "https://github.com/brgjr10/kaleidosync",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 23771,
+      "openIssues": 44,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/kaleidosync/",
+      "watchers": 1,
+      "hasPages": true,
+      "languages": {
+        "JavaScript": 317733,
+        "HTML": 176938,
+        "C": 24989,
+        "Swift": 13546,
+        "PowerShell": 7052,
+        "Shell": 1257
+      },
+      "commits": 141,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+    },
+    {
+      "name": "clean-linux-system-root",
+      "description": "Cleaner script for Linux Debian. ",
+      "language": "Shell",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-07T14:53:02Z",
+      "pushedAt": "2026-12-07T16:29:25Z",
+      "url": "https://github.com/brgjr10/clean-linux-system-root",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 71,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/clean-linux-system-root/",
+      "watchers": 1,
+      "hasPages": true,
+      "languages": {
+        "Shell": 6284
+      },
+      "commits": 5,
+      "readmeImage": ""
+    },
+    {
+      "name": "auto-issuez",
+      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T13:48:32Z",
+      "pushedAt": "2026-12-07T15:53:22Z",
+      "url": "https://github.com/brgjr10/auto-issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 259,
+      "openIssues": 10,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": true,
+      "languages": {
+        "HTML": 1637872,
+        "Python": 224227,
+        "Shell": 4554,
+        "Dockerfile": 907
+      },
+      "commits": 33,
+      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
+    },
+    {
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-07T05:27:28Z",
+      "url": "https://github.com/brgjr10/fixer",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 174,
+      "openIssues": 36,
+      "license": "",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "Python": 87116,
+        "HTML": 77463,
+        "Dockerfile": 1036
+      },
+      "commits": 50,
+      "readmeImage": ""
+    },
+    {
       "name": "radioapp",
       "description": "OpenMHz radio scanner activity monitor and audio streaming app. Built for trunked radio systems with talkgroup filtering, history browsing, map plotting, and Web Audio EQ.",
       "language": "JavaScript",
@@ -307,6 +432,33 @@
       },
       "commits": 39,
       "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
+    },
+    {
+      "name": "daily-recap-bot",
+      "description": "Automated daily recap of your coding activity, posted to Discord. ",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T13:53:56Z",
+      "pushedAt": "2026-12-07T05:17:08Z",
+      "url": "https://github.com/brgjr10/daily-recap-bot",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 40,
+      "openIssues": 7,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 30544,
+        "Python": 9158,
+        "PowerShell": 1483
+      },
+      "commits": 27,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
     },
     {
       "name": "Zima-MCP",
@@ -454,41 +606,112 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
-      "name": "kaleidosync",
-      "description": "Universal, standalone desktop app that renders 50 visualizers synced in real-time to any preferred music source. ",
-      "language": "JavaScript",
+      "name": "ez-resolution-changer",
+      "description": "Host Resolution Matching for Moonlight Streaming",
+      "language": "PowerShell",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-11T23:47:45Z",
+      "pushedAt": "2026-10-12T14:06:49Z",
+      "url": "https://github.com/brgjr10/ez-resolution-changer",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "main",
+      "size": 33,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "PowerShell": 54478,
+        "C#": 1993,
+        "Batchfile": 176
+      },
+      "commits": 6,
+      "readmeImage": "https://github.com/user-attachments/assets/b1b70b4c-74de-4486-ab86-1b16b79d96a9"
+    },
+    {
+      "name": "git-helpers",
+      "description": "Two PowerShell helper scripts for everyday git flows.",
+      "language": "PowerShell",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-12T13:40:42Z",
+      "pushedAt": "2026-10-12T14:01:33Z",
+      "url": "https://github.com/brgjr10/git-helpers",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "master",
+      "size": 11,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "PowerShell": 6511,
+        "Batchfile": 222
+      },
+      "commits": 4,
+      "readmeImage": "https://github.com/user-attachments/assets/46de530c-9964-4e38-a281-031145aded95"
+    },
+    {
+      "name": "dev-nuke-windows",
+      "description": "A nuclear option for clearing developer bloat on Windows in one shot.",
+      "language": "Batchfile",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-06T01:00:29Z",
+      "pushedAt": "2026-10-09T00:07:58Z",
+      "url": "https://github.com/brgjr10/dev-nuke-windows",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "main",
+      "size": 8,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "Batchfile": 2152
+      },
+      "commits": 4,
+      "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
+    },
+    {
+      "name": "plane-tracker",
+      "description": "Plane Tracker is an flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
+      "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "topics": [
-        "audio-visualization",
-        "javascript",
-        "music-visualizer",
-        "spotify",
-        "threejs",
-        "webgl"
-      ],
-      "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-08T17:11:03Z",
-      "url": "https://github.com/brgjr10/kaleidosync",
+      "topics": [],
+      "createdAt": "2026-11-09T08:06:30Z",
+      "pushedAt": "2026-12-08T23:50:13Z",
+      "url": "https://github.com/brgjr10/plane-tracker",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 23770,
-      "openIssues": 45,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/kaleidosync/",
+      "size": 160214,
+      "openIssues": 0,
+      "license": "",
+      "homepage": "",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "JavaScript": 313358,
-        "HTML": 176771,
-        "C": 24989,
-        "Swift": 13546,
-        "PowerShell": 7052,
-        "Shell": 1257
+        "TypeScript": 192526,
+        "SCSS": 32719,
+        "HTML": 17945,
+        "Python": 17591,
+        "JavaScript": 969,
+        "Dockerfile": 525
       },
-      "commits": 131,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
+      "commits": 82,
+      "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
     },
     {
       "name": "brgjr10",
@@ -498,77 +721,24 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-08T01:50:56Z",
+      "pushedAt": "2026-12-08T18:07:14Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 1182,
+      "size": 1185,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 193714,
+        "HTML": 193713,
         "JavaScript": 69620,
         "PowerShell": 202
       },
       "commits": 26,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
-    },
-    {
-      "name": "clean-linux-system-root",
-      "description": "Cleaner script for Linux Debian. ",
-      "language": "Shell",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-12-07T14:53:02Z",
-      "pushedAt": "2026-12-07T16:29:25Z",
-      "url": "https://github.com/brgjr10/clean-linux-system-root",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 71,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/clean-linux-system-root/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "Shell": 6284
-      },
-      "commits": 5,
-      "readmeImage": ""
-    },
-    {
-      "name": "auto-issuez",
-      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-12-07T15:53:22Z",
-      "url": "https://github.com/brgjr10/auto-issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 259,
-      "openIssues": 10,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 1637872,
-        "Python": 224227,
-        "Shell": 4554,
-        "Dockerfile": 907
-      },
-      "commits": 33,
-      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
     },
     {
       "name": "drawpyo",
@@ -598,33 +768,6 @@
       },
       "commits": 70,
       "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
-    },
-    {
-      "name": "fixer",
-      "description": "Automatic fixer for issues created by on Github repos.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T21:00:50Z",
-      "pushedAt": "2026-12-07T05:27:28Z",
-      "url": "https://github.com/brgjr10/fixer",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 174,
-      "openIssues": 36,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 87116,
-        "HTML": 77463,
-        "Dockerfile": 1036
-      },
-      "commits": 50,
-      "readmeImage": ""
     },
     {
       "name": "youtube-deskop",
@@ -786,33 +929,6 @@
       "readmeImage": ""
     },
     {
-      "name": "daily-recap-bot",
-      "description": "Automated daily recap of your coding activity, posted to Discord. ",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T13:53:56Z",
-      "pushedAt": "2026-12-07T05:17:08Z",
-      "url": "https://github.com/brgjr10/daily-recap-bot",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 40,
-      "openIssues": 7,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 30544,
-        "Python": 9158,
-        "PowerShell": 1483
-      },
-      "commits": 27,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
-    },
-    {
       "name": "PatrolTube",
       "description": "FastAPI + yt-dlp web app for searching and displaying Ohio police bodycam and dashcam videos from YouTube. Deployed via Docker at port 8001.",
       "language": "Python",
@@ -927,35 +1043,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/6859a83c-9541-4a38-939b-59ef5084809f"
     },
     {
-      "name": "plane-tracker",
-      "description": "Plane Tracker is an flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-09T08:06:30Z",
-      "pushedAt": "2026-12-04T20:14:32Z",
-      "url": "https://github.com/brgjr10/plane-tracker",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 160158,
-      "openIssues": 0,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 192508,
-        "SCSS": 33577,
-        "HTML": 17941,
-        "Python": 17591,
-        "Dockerfile": 525
-      },
-      "commits": 82,
-      "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
-    },
-    {
       "name": "coil-calculator",
       "description": "Coil Calculator with extensive testing scaffolding.",
       "language": "HTML",
@@ -1010,84 +1097,6 @@
       },
       "commits": 36,
       "readmeImage": ""
-    },
-    {
-      "name": "ez-resolution-changer",
-      "description": "Host Resolution Matching for Moonlight Streaming",
-      "language": "PowerShell",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-11T23:47:45Z",
-      "pushedAt": "2026-10-12T14:06:49Z",
-      "url": "https://github.com/brgjr10/ez-resolution-changer",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 33,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "PowerShell": 54478,
-        "C#": 1993,
-        "Batchfile": 176
-      },
-      "commits": 6,
-      "readmeImage": "https://github.com/user-attachments/assets/b1b70b4c-74de-4486-ab86-1b16b79d96a9"
-    },
-    {
-      "name": "git-helpers",
-      "description": "Two PowerShell helper scripts for everyday git flows.",
-      "language": "PowerShell",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:40:42Z",
-      "pushedAt": "2026-10-12T14:01:33Z",
-      "url": "https://github.com/brgjr10/git-helpers",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "master",
-      "size": 11,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "PowerShell": 6511,
-        "Batchfile": 222
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/46de530c-9964-4e38-a281-031145aded95"
-    },
-    {
-      "name": "dev-nuke-windows",
-      "description": "A nuclear option for clearing developer bloat on Windows in one shot.",
-      "language": "Batchfile",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-06T01:00:29Z",
-      "pushedAt": "2026-10-09T00:07:58Z",
-      "url": "https://github.com/brgjr10/dev-nuke-windows",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 8,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Batchfile": 2152
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
       "name": "HASSIO-Rainmeter-Widget",
