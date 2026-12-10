@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:37:44.850Z",
+  "generatedAt": "2026-12-10T14:19:09.164Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -38,7 +38,7 @@
       "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-09T03:39:39Z",
+    "lastPush": "2026-12-09T20:37:46Z",
     "activeThisMonth": 292,
     "peakMonth": "2026-10",
     "peakMonthCommits": 293
@@ -46,7 +46,7 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27985914,
+      "bytes": 27985959,
       "pct": 66.1
     },
     {
@@ -128,68 +128,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-26",
+        "end": "2026-08-27",
         "count": 93
       },
       {
-        "end": "2026-09-02",
+        "end": "2026-09-03",
         "count": 6
       },
       {
-        "end": "2026-09-09",
+        "end": "2026-09-10",
         "count": 0
       },
       {
-        "end": "2026-09-16",
+        "end": "2026-09-17",
         "count": 0
       },
       {
-        "end": "2026-09-23",
+        "end": "2026-09-24",
         "count": 0
       },
       {
-        "end": "2026-09-30",
-        "count": 53
+        "end": "2026-10-01",
+        "count": 107
       },
       {
-        "end": "2026-10-07",
-        "count": 145
+        "end": "2026-10-08",
+        "count": 0
       },
       {
-        "end": "2026-10-14",
-        "count": 89
+        "end": "2026-10-15",
+        "count": 88
       },
       {
-        "end": "2026-10-21",
+        "end": "2026-10-22",
         "count": 25
       },
       {
-        "end": "2026-10-28",
+        "end": "2026-10-29",
         "count": 34
       },
       {
-        "end": "2026-11-04",
+        "end": "2026-11-05",
         "count": 79
       },
       {
-        "end": "2026-11-11",
+        "end": "2026-11-12",
         "count": 48
       },
       {
-        "end": "2026-11-18",
-        "count": 90
+        "end": "2026-11-19",
+        "count": 105
       },
       {
-        "end": "2026-11-25",
-        "count": 21
+        "end": "2026-11-26",
+        "count": 0
       },
       {
-        "end": "2026-12-02",
-        "count": 200
+        "end": "2026-12-03",
+        "count": 0
       },
       {
-        "end": "2026-12-09",
-        "count": 131
+        "end": "2026-12-10",
+        "count": 0
       }
     ],
     "months": [
@@ -235,11 +235,11 @@
       },
       {
         "month": "2026-07",
-        "count": 34
+        "count": 0
       },
       {
         "month": "2026-08",
-        "count": 142
+        "count": 0
       },
       {
         "month": "2026-09",
@@ -691,19 +691,19 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-09T03:39:39Z",
+      "pushedAt": "2026-12-09T20:37:46Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 1191,
+      "size": 1194,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 193862,
+        "HTML": 193907,
         "JavaScript": 69620,
         "PowerShell": 202
       },
