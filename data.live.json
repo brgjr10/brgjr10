@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:09:11.322Z",
+  "generatedAt": "2026-12-12T05:47:39.100Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -38,21 +38,21 @@
       "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-10T14:19:10Z",
+    "lastPush": "2026-12-12T03:06:44Z",
     "activeThisMonth": 292,
-    "peakMonth": "2026-12",
-    "peakMonthCommits": 292
+    "peakMonth": "2026-10",
+    "peakMonthCommits": 293
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27985951,
+      "bytes": 27986012,
       "pct": 66.1
     },
     {
       "name": "TypeScript",
-      "bytes": 5522922,
-      "pct": 13.1
+      "bytes": 5521815,
+      "pct": 13
     },
     {
       "name": "Rust",
@@ -66,7 +66,7 @@
     },
     {
       "name": "Python",
-      "bytes": 1817826,
+      "bytes": 1819449,
       "pct": 4.3
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 34438,
+      "bytes": 35101,
       "pct": 0.1
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 15524,
+      "bytes": 15553,
       "pct": 0
     },
     {
@@ -128,68 +128,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-28",
+        "end": "2026-08-29",
         "count": 99
       },
       {
-        "end": "2026-09-04",
+        "end": "2026-09-05",
         "count": 0
       },
       {
-        "end": "2026-09-11",
+        "end": "2026-09-12",
         "count": 0
       },
       {
-        "end": "2026-09-18",
+        "end": "2026-09-19",
         "count": 0
       },
       {
-        "end": "2026-09-25",
+        "end": "2026-09-26",
         "count": 0
       },
       {
-        "end": "2026-10-02",
+        "end": "2026-10-03",
         "count": 107
       },
       {
-        "end": "2026-10-09",
-        "count": 106
+        "end": "2026-10-10",
+        "count": 107
       },
       {
-        "end": "2026-10-16",
-        "count": 74
+        "end": "2026-10-17",
+        "count": 73
       },
       {
-        "end": "2026-10-23",
-        "count": 25
+        "end": "2026-10-24",
+        "count": 46
       },
       {
-        "end": "2026-10-30",
-        "count": 34
+        "end": "2026-10-31",
+        "count": 13
       },
       {
-        "end": "2026-11-06",
+        "end": "2026-11-07",
         "count": 79
       },
       {
-        "end": "2026-11-13",
+        "end": "2026-11-14",
         "count": 48
       },
       {
-        "end": "2026-11-20",
+        "end": "2026-11-21",
         "count": 111
       },
       {
-        "end": "2026-11-27",
+        "end": "2026-11-28",
         "count": 4
       },
       {
-        "end": "2026-12-04",
-        "count": 259
+        "end": "2026-12-05",
+        "count": 263
       },
       {
-        "end": "2026-12-11",
-        "count": 68
+        "end": "2026-12-12",
+        "count": 64
       }
     ],
     "months": [
@@ -243,11 +243,11 @@
       },
       {
         "month": "2026-09",
-        "count": 0
+        "count": 53
       },
       {
         "month": "2026-10",
-        "count": 0
+        "count": 293
       },
       {
         "month": "2026-11",
@@ -684,33 +684,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-10T14:19:10Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 1197,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 193899,
-        "JavaScript": 69620,
-        "PowerShell": 202
-      },
-      "commits": 26,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
-    },
-    {
       "name": "plane-tracker",
       "description": "Plane Tracker is a flight tracking and air traffic simulation platform built with Angular, Google Maps, Three.js & Custom Shaders.",
       "language": "TypeScript",
@@ -718,27 +691,54 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-11-09T08:06:30Z",
-      "pushedAt": "2026-12-08T23:50:13Z",
+      "pushedAt": "2026-12-12T03:06:44Z",
       "url": "https://github.com/brgjr10/plane-tracker",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 160214,
+      "size": 160231,
       "openIssues": 0,
       "license": "",
       "homepage": "https://brgjr10.github.io/plane-tracker/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "TypeScript": 192526,
-        "SCSS": 32719,
-        "HTML": 17945,
-        "Python": 17591,
+        "TypeScript": 191419,
+        "SCSS": 33382,
+        "Python": 19214,
+        "HTML": 18001,
         "JavaScript": 969,
-        "Dockerfile": 525
+        "Dockerfile": 554
       },
-      "commits": 82,
+      "commits": 83,
       "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-11T09:09:12Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 1200,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 193904,
+        "JavaScript": 69620,
+        "PowerShell": 202
+      },
+      "commits": 26,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "drawpyo",
