@@ -1,0 +1,19 @@
+{
+  "name": "brgjr10-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generates the brgjr10 profile README cards from the GitHub API",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "build": "node build.mjs",
+    "site": "node site.mjs",
+    "readme": "node readme.mjs",
+    "verify": "node verify.mjs",
+    "preview": "node sync.mjs && node build.mjs && node site.mjs && node readme.mjs && node verify.mjs",
+    "all": "npm run sync && npm run build && npm run site && npm run readme && npm run verify"
+  }
+}
