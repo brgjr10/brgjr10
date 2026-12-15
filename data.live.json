@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:01:27.482Z",
+  "generatedAt": "2026-12-15T16:46:08.696Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,7 +18,7 @@
   "totals": {
     "publicRepos": 43,
     "ownedRepos": 43,
-    "commits": 1185,
+    "commits": 1186,
     "stars": 14,
     "starRepos": [
       "watson-osint-linux",
@@ -36,15 +36,15 @@
       "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-15T04:01:23Z",
-    "activeThisMonth": 320,
+    "lastPush": "2026-12-15T16:42:23Z",
+    "activeThisMonth": 321,
     "peakMonth": "2026-12",
-    "peakMonthCommits": 320
+    "peakMonthCommits": 321
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28021665,
+      "bytes": 28021759,
       "pct": 65.6
     },
     {
@@ -147,11 +147,11 @@
       },
       {
         "end": "2026-10-06",
-        "count": 0
+        "count": 143
       },
       {
         "end": "2026-10-13",
-        "count": 30
+        "count": 0
       },
       {
         "end": "2026-10-20",
@@ -187,7 +187,7 @@
       },
       {
         "end": "2026-12-15",
-        "count": 28
+        "count": 0
       }
     ],
     "months": [
@@ -253,7 +253,7 @@
       },
       {
         "month": "2026-12",
-        "count": 320
+        "count": 321
       }
     ]
   },
@@ -622,6 +622,33 @@
       "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-15T16:42:23Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 144,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 228068,
+        "JavaScript": 69633,
+        "PowerShell": 202
+      },
+      "commits": 1,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
       "name": "kvistcode",
       "description": "Command center for AI coding agents: Claude, ChatGPT (Codex) and Grok side by side in one cross-platform desktop app.",
       "language": "TypeScript",
@@ -681,33 +708,6 @@
       },
       "commits": 5,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/github-pulse/main/docs/demo.gif"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-14T20:54:49Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 78,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 227974,
-        "JavaScript": 69633,
-        "PowerShell": 202
-      },
-      "commits": 1,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "odot-dashboard",
