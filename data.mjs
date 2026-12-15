@@ -254,31 +254,85 @@ export const stack = {
 
 export const folders = [
   {
-    id: 'tools',
-    name: 'Tools & Automation',
-    projects: ['watson-osint-linux', 'auto-issuez', 'fixer', 'daily-recap-bot', 'radioapp', 'clean-linux-system-root', 'issuez']
+    id: 'ai-agents',
+    name: 'AI, MCP & Agents',
+    projects: [
+      'codebase-memory-mcp-dockerfiles',
+      'kilo-agent-mgr',
+      'kilo-config-management',
+      'Zima-MCP',
+      'kvistcode'
+    ]
   },
   {
-    id: 'dashboards',
+    id: 'media-entertainment',
+    name: 'Media, Audio & Streaming',
+    projects: [
+      'PatrolTube',
+      'pit-tv',
+      'SpotifyConnectLocal',
+      'strudel-ui',
+      'watch-later',
+      'kaleidosync',
+      'youtube-deskop'
+    ]
+  },
+  {
+    id: 'dashboards-viz',
     name: 'Dashboards & Visualization',
-    projects: ['custom-dashboard', 'odot-dashboard', 'drawpyo', 'strudel-ui']
+    projects: [
+      'custom-dashboard',
+      'drawpyo',
+      'odot-dashboard',
+      'radioapp',
+      'watson-osint-linux',
+      'satellite-app',
+      'dispo-deals',
+      'issuez',
+      'plane-tracker'
+    ]
   },
   {
-    id: 'system-admin',
-    name: 'System Admin',
-    projects: ['kilo-config-management', 'kilo-agent-mgr', 'PatrolTube', 'pit-tv', 'watch-later']
+    id: 'dev-automation',
+    name: 'Dev & Workflow Automation',
+    projects: [
+      'auto-issuez',
+      'fixer',
+      'daily-recap-bot',
+      'git-helpers',
+      'tampermonkey-scripts',
+      'brgjr10',
+      'gitphoto',
+      'SparrowCord'
+    ]
   },
   {
-    id: 'homelab',
-    name: 'Home Lab & AI',
-    projects: ['Zima-MCP', 'codebase-memory-mcp-dockerfiles', 'kaleidosync-docker', 'SpotifyConnectLocal', 'tampermonkey-scripts']
+    id: 'sysadmin-os',
+    name: 'System Admin & OS Utilities',
+    projects: [
+      'clean-linux-system-root',
+      'dev-nuke-windows',
+      'ez-resolution-changer',
+    ]
   },
   {
     id: 'archived',
     name: 'Archived Projects',
-    projects: ['ez-resolution-changer', 'git-helpers', 'dev-nuke-windows', 'HASSIO-Rainmeter-Widget', 'DeadVisionAi', 'FactorApp', 'Grocery_List', 'WFProfileManager', 'ModelRouter']
+    projects: [
+      'kaleidosync-docker',
+      'DeadVisionAi',
+      'FactorApp',
+      'Grocery_List',
+      'HASSIO-Rainmeter-Widget',
+      'ModelRouter',
+      'WFProfileManager',
+      'coil-calculator',
+      'WFProj',
+      'brgjr10.github.io'
+    ]
   }
 ];
+
 
 // ---------- the prose / data boundary ----------
 
