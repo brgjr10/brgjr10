@@ -22,6 +22,7 @@ const live = JSON.parse(readFileSync(join(ROOT, 'data.live.json'), 'utf8'));
 
 const payload = {
   ...live,
+  folders: D.folders,
   prose: {
     tagline: D.siteProse.tagline,
     blurb: D.siteProse.blurb,

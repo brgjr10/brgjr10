@@ -252,6 +252,34 @@ export const stack = {
   }))
 };
 
+export const folders = [
+  {
+    id: 'tools',
+    name: 'Tools & Automation',
+    projects: ['watson-osint-linux', 'auto-issuez', 'fixer', 'daily-recap-bot', 'radioapp', 'clean-linux-system-root', 'issuez']
+  },
+  {
+    id: 'dashboards',
+    name: 'Dashboards & Visualization',
+    projects: ['custom-dashboard', 'odot-dashboard', 'drawpyo', 'strudel-ui']
+  },
+  {
+    id: 'system-admin',
+    name: 'System Admin',
+    projects: ['kilo-config-management', 'kilo-agent-mgr', 'PatrolTube', 'pit-tv', 'watch-later']
+  },
+  {
+    id: 'homelab',
+    name: 'Home Lab & AI',
+    projects: ['Zima-MCP', 'codebase-memory-mcp-dockerfiles', 'kaleidosync-docker', 'SpotifyConnectLocal', 'tampermonkey-scripts']
+  },
+  {
+    id: 'archived',
+    name: 'Archived Projects',
+    projects: ['ez-resolution-changer', 'git-helpers', 'dev-nuke-windows', 'HASSIO-Rainmeter-Widget', 'DeadVisionAi', 'FactorApp', 'Grocery_List', 'WFProfileManager', 'ModelRouter']
+  }
+];
+
 // ---------- the prose / data boundary ----------
 
 // Every hand-written string that reaches a card. verify.mjs exempts exactly

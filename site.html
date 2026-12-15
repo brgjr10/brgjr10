@@ -440,6 +440,15 @@ table.repos .dim { color: var(--faint); font-family: var(--font-mono); font-size
 }
 .empty button:hover { border-color: var(--accent); color: var(--text); background: var(--panel2); box-shadow: var(--shadow-sm); }
 
+/* Folder groupings: hard-coded in data.mjs, read-only on the page.
+   The explorer groups projects under these sections; no tile strip and
+   no editing UI exist on purpose. */
+.folder-section { margin-bottom: 48px; }
+.folder-section:last-child { margin-bottom: 0; }
+.folder-head-full { font-family: var(--font-mono); font-size: 14px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+.folder-name { color: var(--accent); }
+.folder-count { color: var(--muted); font-size: 12px; font-weight: 700; }
+
 /* ---------- stats tiles ---------- */
 .tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; }
 .tile {
@@ -1013,6 +1022,14 @@ const DATA = /*__PROFILE_DATA__*/null;
     theme: store.get('theme', null) || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
   };
 
+  // Folders are hard-coded in data.mjs and stamped into DATA by
+  // site.mjs. They are read-only on the page: the explorer groups
+  // projects under them; nothing can create, modify, or delete
+  // folders from the browser.
+  var FOLDERS = DATA.folders || [];
+  function folderById(id) { return FOLDERS.find(function (f) { return f.id === id; }); }
+  function folderProjectNames(id) { var f = folderById(id); return f ? f.projects.slice() : []; }
+
   /* ---------- derived data ---------- */
 
   // Older snapshots predate the per-repo depth fields; defaults keep
@@ -1066,6 +1083,42 @@ const DATA = /*__PROFILE_DATA__*/null;
       return true;
     });
     return out.sort(SORTERS[state.sort] || SORTERS.stars);
+  }
+
+  function repoMatchesFilters(r) {
+    if (!state.showArchived && r.archived) return false;
+    if (state.lang && r.language !== state.lang) return false;
+    var q = state.q.trim().toLowerCase();
+    if (q) {
+      var hay = (r.name + ' ' + describe(r) + ' ' + r.topics.join(' ') + ' ' + r.language).toLowerCase();
+      if (hay.indexOf(q) === -1) return false;
+    }
+    return true;
+  }
+
+  function anyUnfiled() {
+    var filed = {};
+    FOLDERS.forEach(function (f) { f.projects.forEach(function (n) { filed[n] = 1; }); });
+    return repos.some(function (r) { return !filed[r.name]; });
+  }
+
+  function unfiledRepos() {
+    var filed = {};
+    FOLDERS.forEach(function (f) { f.projects.forEach(function (n) { filed[n] = 1; }); });
+    return repos.filter(function (r) {
+      if (filed[r.name]) return false;
+      return repoMatchesFilters(r);
+    }).sort(SORTERS[state.sort] || SORTERS.stars);
+  }
+
+  function folderRepos(id) {
+    var names = folderProjectNames(id);
+    if (!names.length) return [];
+    var set = {};
+    names.forEach(function (n) { set[n] = 1; });
+    return repos.filter(function (r) {
+      return set[r.name] && repoMatchesFilters(r);
+    }).sort(SORTERS[state.sort] || SORTERS.stars);
   }
 
   /* ---------- theme ---------- */
@@ -1217,14 +1270,40 @@ const DATA = /*__PROFILE_DATA__*/null;
   }
 
   function renderExplorer() {
-    var list = filtered();
     var total = repos.filter(function (r) { return state.showArchived || !r.archived; }).length;
-    $('#resultCount').textContent = 'SHOWING ' + list.length + ' OF ' + total + ' REPOS';
-    $('#explorer').innerHTML = list.length
-      ? (state.view === 'grid'
-          ? '<div class="repogrid">' + list.map(cardHTML).join('') + '</div>'
-          : tableHTML(list))
-      : '<div class="empty"><div class="big">No repos match these filters</div>Try a different search, or clear the active filters.<br><button id="clearFilters">CLEAR ALL FILTERS</button></div>';
+    var unfiled = unfiledRepos();
+    var list = filtered();
+    var content = '';
+
+    // New/unfiled section at top when unfiled projects exist
+    if (unfiled.length) {
+      content += '<div class="sec-head"><span class="sec-kicker">NEW</span><h2 class="sec-title">UNFILED</h2></div>' +
+        (state.view === 'grid'
+          ? '<div class="repogrid">' + unfiled.map(cardHTML).join('') + '</div>'
+          : tableHTML(unfiled));
+    }
+
+    // Folder sections below (folders are hard-coded; each section lists
+    // the projects assigned to that folder that pass the filters)
+    var sections = FOLDERS.map(function (f) {
+      var items = f.projects
+        .map(function (n) { return repoByName(n); })
+        .filter(function (r) { return r && repoMatchesFilters(r); })
+        .map(cardHTML)
+        .join('');
+      if (!items) return '';
+      return '<div class="folder-section"><div class="folder-head-full"><span class="folder-name">' + esc(f.name) + '</span> · <span class="folder-count">' + f.projects.length + ' project' + (f.projects.length === 1 ? '' : 's') + '</span></div><div class="repogrid">' + items + '</div></div>';
+    }).join('');
+    if (sections) {
+      content += '<div class="folders-full">' + sections + '</div>';
+    }
+
+    if (!content) {
+      content = '<div class="empty"><div class="big">No projects match these filters</div>Try a different search, or clear the active filters.<br><button id="clearFilters">CLEAR ALL FILTERS</button></div>';
+    }
+
+    $('#resultCount').textContent = 'SHOWING ' + (unfiled.length + list.length) + ' OF ' + total + ' REPOS';
+    $('#explorer').innerHTML = content;
 
     // language chips with live counts
     var counts = new Map();
@@ -1257,7 +1336,7 @@ var f = [];
     sw.classList.toggle('on', state.showArchived);
     sw.setAttribute('aria-checked', String(state.showArchived));
 
-    $('#projectsMeta').textContent = list.length + ' repos · ' + fmtNum(repos.reduce(function (s, r) { return s + r.stars; }, 0)) + ' stars · newest push ' + relTime(DATA.totals.lastPush);
+    $('#projectsMeta').textContent = total + ' repos · ' + (unfiled.length + list.length) + ' shown · ' + fmtNum(repos.reduce(function (s, r) { return s + r.stars; }, 0)) + ' stars';
   }
 
   /* ---------- telemetry ---------- */
