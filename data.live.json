@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:54:48.319Z",
+  "generatedAt": "2026-12-15T10:01:27.482Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,8 +18,8 @@
   "totals": {
     "publicRepos": 43,
     "ownedRepos": 43,
-    "commits": 1182,
-    "stars": 17,
+    "commits": 1185,
+    "stars": 14,
     "starRepos": [
       "watson-osint-linux",
       "kaleidosync",
@@ -31,38 +31,36 @@
       "radioapp",
       "daily-recap-bot",
       "custom-dashboard",
-      "radio-camera-bridge",
-      "kvistcode",
       "ez-resolution-changer",
       "git-helpers",
       "dev-nuke-windows"
     ],
     "languages": 16,
-    "lastPush": "2026-12-14T20:50:33Z",
-    "activeThisMonth": 315,
+    "lastPush": "2026-12-15T04:01:23Z",
+    "activeThisMonth": 320,
     "peakMonth": "2026-12",
-    "peakMonthCommits": 315
+    "peakMonthCommits": 320
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 27986003,
-      "pct": 66.1
+      "bytes": 28021665,
+      "pct": 65.6
     },
     {
       "name": "TypeScript",
-      "bytes": 5521815,
-      "pct": 13
+      "bytes": 5653525,
+      "pct": 13.2
     },
     {
       "name": "Rust",
-      "bytes": 3814623,
-      "pct": 9
+      "bytes": 3923487,
+      "pct": 9.2
     },
     {
       "name": "JavaScript",
-      "bytes": 2394350,
-      "pct": 5.7
+      "bytes": 2537048,
+      "pct": 5.9
     },
     {
       "name": "Python",
@@ -71,7 +69,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 553049,
+      "bytes": 556131,
       "pct": 1.3
     },
     {
@@ -96,12 +94,12 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 15553,
+      "bytes": 16770,
       "pct": 0
     },
     {
       "name": "Shell",
-      "bytes": 14007,
+      "bytes": 14963,
       "pct": 0
     },
     {
@@ -128,68 +126,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-08-31",
-        "count": 31
+        "end": "2026-09-01",
+        "count": 6
       },
       {
-        "end": "2026-09-07",
+        "end": "2026-09-08",
         "count": 0
       },
       {
-        "end": "2026-09-14",
+        "end": "2026-09-15",
         "count": 0
       },
       {
-        "end": "2026-09-21",
+        "end": "2026-09-22",
         "count": 0
       },
       {
-        "end": "2026-09-28",
-        "count": 23
+        "end": "2026-09-29",
+        "count": 42
       },
       {
-        "end": "2026-10-05",
-        "count": 146
-      },
-      {
-        "end": "2026-10-12",
+        "end": "2026-10-06",
         "count": 0
       },
       {
-        "end": "2026-10-19",
-        "count": 63
+        "end": "2026-10-13",
+        "count": 30
       },
       {
-        "end": "2026-10-26",
-        "count": 54
+        "end": "2026-10-20",
+        "count": 69
       },
       {
-        "end": "2026-11-02",
-        "count": 76
-      },
-      {
-        "end": "2026-11-09",
-        "count": 0
-      },
-      {
-        "end": "2026-11-16",
-        "count": 80
-      },
-      {
-        "end": "2026-11-23",
-        "count": 79
-      },
-      {
-        "end": "2026-11-30",
+        "end": "2026-10-27",
         "count": 39
       },
       {
-        "end": "2026-12-07",
-        "count": 274
+        "end": "2026-11-03",
+        "count": 76
       },
       {
-        "end": "2026-12-14",
-        "count": 41
+        "end": "2026-11-10",
+        "count": 0
+      },
+      {
+        "end": "2026-11-17",
+        "count": 136
+      },
+      {
+        "end": "2026-11-24",
+        "count": 23
+      },
+      {
+        "end": "2026-12-01",
+        "count": 190
+      },
+      {
+        "end": "2026-12-08",
+        "count": 139
+      },
+      {
+        "end": "2026-12-15",
+        "count": 28
       }
     ],
     "months": [
@@ -251,11 +249,11 @@
       },
       {
         "month": "2026-11",
-        "count": 274
+        "count": 272
       },
       {
         "month": "2026-12",
-        "count": 315
+        "count": 320
       }
     ]
   },
@@ -264,7 +262,7 @@
       "name": "watson-osint-linux",
       "description": "Watson — free OSINT tool adapted for Linux: people search across public sites by nickname, email, phone or website. ",
       "language": "TypeScript",
-      "stars": 3,
+      "stars": 2,
       "forks": 0,
       "topics": [],
       "createdAt": "2026-11-01T19:27:53Z",
@@ -277,7 +275,7 @@
       "openIssues": 0,
       "license": "MIT",
       "homepage": "",
-      "watchers": 3,
+      "watchers": 2,
       "hasPages": false,
       "languages": {
         "TypeScript": 92701,
@@ -303,12 +301,12 @@
         "webgl"
       ],
       "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-14T20:50:33Z",
+      "pushedAt": "2026-12-14T20:59:19Z",
       "url": "https://github.com/brgjr10/kaleidosync",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 23940,
+      "size": 24112,
       "openIssues": 44,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/kaleidosync/",
@@ -338,7 +336,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 5088,
+      "size": 4453,
       "openIssues": 21,
       "license": "MIT",
       "homepage": "",
@@ -366,7 +364,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 13710,
+      "size": 13712,
       "openIssues": 34,
       "license": "MIT",
       "homepage": "",
@@ -546,66 +544,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
-      "name": "radio-camera-bridge",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-26T00:47:51Z",
-      "pushedAt": "2026-11-26T01:01:45Z",
-      "url": "https://github.com/brgjr10/radio-camera-bridge",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 4,
-      "openIssues": 8,
-      "license": "",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 5820,
-        "CSS": 675,
-        "HTML": 596,
-        "Dockerfile": 96
-      },
-      "commits": 2,
-      "readmeImage": ""
-    },
-    {
-      "name": "kvistcode",
-      "description": "Command center for AI coding agents: Claude, ChatGPT (Codex) and Grok side by side in one cross-platform desktop app.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-25T07:51:23Z",
-      "pushedAt": "2026-11-25T21:23:17Z",
-      "url": "https://github.com/brgjr10/kvistcode",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 16295,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "https://kvistcode.com",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 4980306,
-        "Rust": 3798086,
-        "Python": 87472,
-        "CSS": 79047,
-        "JavaScript": 34228,
-        "HTML": 3055,
-        "NSIS": 2544,
-        "Shell": 1548
-      },
-      "commits": 0,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
-    },
-    {
       "name": "ez-resolution-changer",
       "description": "Host Resolution Matching for Moonlight Streaming",
       "language": "PowerShell",
@@ -684,6 +622,67 @@
       "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
+      "name": "kvistcode",
+      "description": "Command center for AI coding agents: Claude, ChatGPT (Codex) and Grok side by side in one cross-platform desktop app.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-25T07:51:23Z",
+      "pushedAt": "2026-12-15T04:01:23Z",
+      "url": "https://github.com/brgjr10/kvistcode",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 14235,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "https://kvistcode.com",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 5112016,
+        "Rust": 3906950,
+        "Python": 87472,
+        "CSS": 79553,
+        "JavaScript": 34228,
+        "HTML": 3055,
+        "NSIS": 2544,
+        "Shell": 1548
+      },
+      "commits": 0,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
+    },
+    {
+      "name": "github-pulse",
+      "description": "Everything trending on GitHub in one place.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-14T20:54:54Z",
+      "pushedAt": "2026-12-14T22:28:19Z",
+      "url": "https://github.com/brgjr10/github-pulse",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 7136,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 148505,
+        "CSS": 3251,
+        "HTML": 2179,
+        "Dockerfile": 1313,
+        "Shell": 956
+      },
+      "commits": 5,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/github-pulse/main/docs/demo.gif"
+    },
+    {
       "name": "brgjr10",
       "description": "GitHub Profile README",
       "language": "HTML",
@@ -691,20 +690,20 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-14T20:50:28Z",
+      "pushedAt": "2026-12-14T20:54:49Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 1383,
+      "size": 78,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 193895,
-        "JavaScript": 69620,
+        "HTML": 227974,
+        "JavaScript": 69633,
         "PowerShell": 202
       },
       "commits": 1,
@@ -723,7 +722,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "master",
-      "size": 952,
+      "size": 954,
       "openIssues": 15,
       "license": "MIT",
       "homepage": "",
@@ -782,7 +781,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 391,
+      "size": 393,
       "openIssues": 13,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/issuez/",
