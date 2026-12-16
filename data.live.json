@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:15:31.707Z",
+  "generatedAt": "2026-12-16T05:54:16.267Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -18,34 +18,27 @@
   "totals": {
     "publicRepos": 43,
     "ownedRepos": 43,
-    "commits": 1186,
-    "stars": 14,
+    "commits": 1189,
+    "stars": 7,
     "starRepos": [
       "watson-osint-linux",
       "kaleidosync",
       "satellite-app",
       "Zima-MCP",
-      "auto-issuez",
-      "fixer",
-      "clean-linux-system-root",
       "radioapp",
-      "daily-recap-bot",
-      "custom-dashboard",
-      "ez-resolution-changer",
-      "git-helpers",
-      "dev-nuke-windows"
+      "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-15T17:12:05Z",
-    "activeThisMonth": 323,
+    "lastPush": "2026-12-15T17:33:45Z",
+    "activeThisMonth": 324,
     "peakMonth": "2026-12",
-    "peakMonthCommits": 323
+    "peakMonthCommits": 324
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28021759,
-      "pct": 65.6
+      "bytes": 28041735,
+      "pct": 65.3
     },
     {
       "name": "TypeScript",
@@ -55,21 +48,21 @@
     {
       "name": "Rust",
       "bytes": 3923487,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "JavaScript",
-      "bytes": 2537048,
-      "pct": 5.9
+      "bytes": 2642316,
+      "pct": 6.1
     },
     {
       "name": "Python",
-      "bytes": 1819449,
-      "pct": 4.3
+      "bytes": 1911460,
+      "pct": 4.4
     },
     {
       "name": "CSS",
-      "bytes": 556131,
+      "bytes": 565767,
       "pct": 1.3
     },
     {
@@ -126,68 +119,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-09-01",
+        "end": "2026-09-02",
         "count": 6
       },
       {
-        "end": "2026-09-08",
+        "end": "2026-09-09",
         "count": 0
       },
       {
-        "end": "2026-09-15",
+        "end": "2026-09-16",
         "count": 0
       },
       {
-        "end": "2026-09-22",
+        "end": "2026-09-23",
         "count": 0
       },
       {
-        "end": "2026-09-29",
-        "count": 42
+        "end": "2026-09-30",
+        "count": 53
       },
       {
-        "end": "2026-10-06",
-        "count": 143
+        "end": "2026-10-07",
+        "count": 135
       },
       {
-        "end": "2026-10-13",
-        "count": 30
-      },
-      {
-        "end": "2026-10-20",
-        "count": 69
-      },
-      {
-        "end": "2026-10-27",
-        "count": 39
-      },
-      {
-        "end": "2026-11-03",
+        "end": "2026-10-14",
         "count": 76
       },
       {
-        "end": "2026-11-10",
-        "count": 0
+        "end": "2026-10-21",
+        "count": 25
       },
       {
-        "end": "2026-11-17",
-        "count": 136
+        "end": "2026-10-28",
+        "count": 34
       },
       {
-        "end": "2026-11-24",
-        "count": 23
+        "end": "2026-11-04",
+        "count": 76
       },
       {
-        "end": "2026-12-01",
-        "count": 190
+        "end": "2026-11-11",
+        "count": 48
       },
       {
-        "end": "2026-12-08",
-        "count": 139
+        "end": "2026-11-18",
+        "count": 90
       },
       {
-        "end": "2026-12-15",
-        "count": 29
+        "end": "2026-11-25",
+        "count": 21
+      },
+      {
+        "end": "2026-12-02",
+        "count": 198
+      },
+      {
+        "end": "2026-12-09",
+        "count": 131
+      },
+      {
+        "end": "2026-12-16",
+        "count": 32
       }
     ],
     "months": [
@@ -233,11 +226,11 @@
       },
       {
         "month": "2026-07",
-        "count": 34
+        "count": 0
       },
       {
         "month": "2026-08",
-        "count": 142
+        "count": 0
       },
       {
         "month": "2026-09",
@@ -253,7 +246,7 @@
       },
       {
         "month": "2026-12",
-        "count": 323
+        "count": 324
       }
     ]
   },
@@ -380,86 +373,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/320b91ce-f93e-4bd5-988b-400dd20e1248"
     },
     {
-      "name": "auto-issuez",
-      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T13:48:32Z",
-      "pushedAt": "2026-12-14T20:03:53Z",
-      "url": "https://github.com/brgjr10/auto-issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 260,
-      "openIssues": 10,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": true,
-      "languages": {
-        "HTML": 1637872,
-        "Python": 224227,
-        "Shell": 4554,
-        "Dockerfile": 907
-      },
-      "commits": 33,
-      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
-    },
-    {
-      "name": "fixer",
-      "description": "Automatic fixer for issues created by on Github repos.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T21:00:50Z",
-      "pushedAt": "2026-12-14T04:22:03Z",
-      "url": "https://github.com/brgjr10/fixer",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 176,
-      "openIssues": 37,
-      "license": "",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "Python": 87116,
-        "HTML": 77463,
-        "Dockerfile": 1036
-      },
-      "commits": 50,
-      "readmeImage": ""
-    },
-    {
-      "name": "clean-linux-system-root",
-      "description": "Cleaner script for Linux Debian. ",
-      "language": "Shell",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-12-07T14:53:02Z",
-      "pushedAt": "2026-12-07T16:29:25Z",
-      "url": "https://github.com/brgjr10/clean-linux-system-root",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 71,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/clean-linux-system-root/",
-      "watchers": 1,
-      "hasPages": true,
-      "languages": {
-        "Shell": 6284
-      },
-      "commits": 5,
-      "readmeImage": ""
-    },
-    {
       "name": "radioapp",
       "description": "OpenMHz radio scanner activity monitor and audio streaming app. Built for trunked radio systems with talkgroup filtering, history browsing, map plotting, and Web Audio EQ.",
       "language": "JavaScript",
@@ -486,33 +399,6 @@
       },
       "commits": 39,
       "readmeImage": "https://github.com/user-attachments/assets/ecf880ed-ecf3-42fe-99c7-d63a5336301a"
-    },
-    {
-      "name": "daily-recap-bot",
-      "description": "Automated daily recap of your coding activity, posted to Discord. ",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T13:53:56Z",
-      "pushedAt": "2026-12-07T05:17:08Z",
-      "url": "https://github.com/brgjr10/daily-recap-bot",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 40,
-      "openIssues": 7,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 30544,
-        "Python": 9158,
-        "PowerShell": 1483
-      },
-      "commits": 27,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
     },
     {
       "name": "custom-dashboard",
@@ -544,82 +430,33 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
-      "name": "ez-resolution-changer",
-      "description": "Host Resolution Matching for Moonlight Streaming",
-      "language": "PowerShell",
-      "stars": 1,
+      "name": "dispo-deals",
+      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
+      "language": "Python",
+      "stars": 0,
       "forks": 0,
       "topics": [],
-      "createdAt": "2026-10-11T23:47:45Z",
-      "pushedAt": "2026-10-12T14:06:49Z",
-      "url": "https://github.com/brgjr10/ez-resolution-changer",
+      "createdAt": "2026-10-12T13:54:20Z",
+      "pushedAt": "2026-12-15T17:33:45Z",
+      "url": "https://github.com/brgjr10/dispo-deals",
       "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 33,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "PowerShell": 54478,
-        "C#": 1993,
-        "Batchfile": 176
-      },
-      "commits": 6,
-      "readmeImage": "https://github.com/user-attachments/assets/b1b70b4c-74de-4486-ab86-1b16b79d96a9"
-    },
-    {
-      "name": "git-helpers",
-      "description": "Two PowerShell helper scripts for everyday git flows.",
-      "language": "PowerShell",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:40:42Z",
-      "pushedAt": "2026-10-12T14:01:33Z",
-      "url": "https://github.com/brgjr10/git-helpers",
-      "private": false,
-      "archived": true,
+      "archived": false,
       "defaultBranch": "master",
-      "size": 11,
-      "openIssues": 0,
+      "size": 3712,
+      "openIssues": 24,
       "license": "MIT",
       "homepage": "",
-      "watchers": 1,
+      "watchers": 0,
       "hasPages": false,
       "languages": {
-        "PowerShell": 6511,
-        "Batchfile": 222
+        "Python": 852587,
+        "HTML": 272666,
+        "JavaScript": 103692,
+        "CSS": 9636,
+        "Dockerfile": 1031
       },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/46de530c-9964-4e38-a281-031145aded95"
-    },
-    {
-      "name": "dev-nuke-windows",
-      "description": "A nuclear option for clearing developer bloat on Windows in one shot.",
-      "language": "Batchfile",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-06T01:00:29Z",
-      "pushedAt": "2026-10-09T00:07:58Z",
-      "url": "https://github.com/brgjr10/dev-nuke-windows",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 8,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "Batchfile": 2152
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
+      "commits": 89,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
     },
     {
       "name": "brgjr10",
@@ -629,24 +466,53 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-15T17:12:05Z",
+      "pushedAt": "2026-12-15T17:15:33Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 144,
+      "size": 258,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 228068,
-        "JavaScript": 69633,
+        "HTML": 267089,
+        "JavaScript": 71209,
         "PowerShell": 202
       },
-      "commits": 2,
+      "commits": 4,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
+      "name": "github-pulse",
+      "description": "Everything trending on GitHub in one place.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-14T20:54:54Z",
+      "pushedAt": "2026-12-15T17:12:36Z",
+      "url": "https://github.com/brgjr10/github-pulse",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 7336,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 148505,
+        "CSS": 3251,
+        "HTML": 2179,
+        "Dockerfile": 1313,
+        "Shell": 956
+      },
+      "commits": 5,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/github-pulse/main/docs/demo.gif"
     },
     {
       "name": "kvistcode",
@@ -679,35 +545,6 @@
       },
       "commits": 0,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
-    },
-    {
-      "name": "github-pulse",
-      "description": "Everything trending on GitHub in one place.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-12-14T20:54:54Z",
-      "pushedAt": "2026-12-14T22:28:19Z",
-      "url": "https://github.com/brgjr10/github-pulse",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 7136,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 148505,
-        "CSS": 3251,
-        "HTML": 2179,
-        "Dockerfile": 1313,
-        "Shell": 956
-      },
-      "commits": 5,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/github-pulse/main/docs/demo.gif"
     },
     {
       "name": "odot-dashboard",
@@ -797,6 +634,34 @@
       "readmeImage": "https://github.com/user-attachments/assets/6859a83c-9541-4a38-939b-59ef5084809f"
     },
     {
+      "name": "auto-issuez",
+      "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T13:48:32Z",
+      "pushedAt": "2026-12-14T20:03:53Z",
+      "url": "https://github.com/brgjr10/auto-issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 260,
+      "openIssues": 10,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 1637872,
+        "Python": 224227,
+        "Shell": 4554,
+        "Dockerfile": 907
+      },
+      "commits": 33,
+      "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
+    },
+    {
       "name": "drawpyo",
       "description": "Visual project planning and diagramming tool built with Electron, React, and Konva",
       "language": "TypeScript",
@@ -826,31 +691,31 @@
       "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
     },
     {
-      "name": "dispo-deals",
-      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-12-14T04:22:17Z",
-      "url": "https://github.com/brgjr10/dispo-deals",
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-14T04:22:03Z",
+      "url": "https://github.com/brgjr10/fixer",
       "private": false,
       "archived": false,
-      "defaultBranch": "master",
-      "size": 3544,
-      "openIssues": 24,
-      "license": "MIT",
+      "defaultBranch": "main",
+      "size": 176,
+      "openIssues": 37,
+      "license": "",
       "homepage": "",
       "watchers": 0,
       "hasPages": false,
       "languages": {
-        "Python": 760576,
-        "HTML": 291711,
-        "Dockerfile": 1031
+        "Python": 87116,
+        "HTML": 77463,
+        "Dockerfile": 1036
       },
-      "commits": 88,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
+      "commits": 50,
+      "readmeImage": ""
     },
     {
       "name": "gitphoto",
@@ -909,6 +774,31 @@
       },
       "commits": 83,
       "readmeImage": "https://github.com/user-attachments/assets/b04b9938-d32e-439c-9cc8-e451e868a2b8"
+    },
+    {
+      "name": "clean-linux-system-root",
+      "description": "Cleaner script for Linux Debian. ",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-07T14:53:02Z",
+      "pushedAt": "2026-12-07T16:29:25Z",
+      "url": "https://github.com/brgjr10/clean-linux-system-root",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 71,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/clean-linux-system-root/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "Shell": 6284
+      },
+      "commits": 5,
+      "readmeImage": ""
     },
     {
       "name": "youtube-deskop",
@@ -1042,6 +932,33 @@
       "readmeImage": ""
     },
     {
+      "name": "daily-recap-bot",
+      "description": "Automated daily recap of your coding activity, posted to Discord. ",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T13:53:56Z",
+      "pushedAt": "2026-12-07T05:17:08Z",
+      "url": "https://github.com/brgjr10/daily-recap-bot",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 40,
+      "openIssues": 7,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 30544,
+        "Python": 9158,
+        "PowerShell": 1483
+      },
+      "commits": 27,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/daily-recap-bot/master/example-discord-embed.svg"
+    },
+    {
       "name": "coil-calculator",
       "description": "Coil Calculator with extensive testing scaffolding.",
       "language": "HTML",
@@ -1096,6 +1013,84 @@
       },
       "commits": 36,
       "readmeImage": ""
+    },
+    {
+      "name": "ez-resolution-changer",
+      "description": "Host Resolution Matching for Moonlight Streaming",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-11T23:47:45Z",
+      "pushedAt": "2026-10-12T14:06:49Z",
+      "url": "https://github.com/brgjr10/ez-resolution-changer",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "main",
+      "size": 33,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "PowerShell": 54478,
+        "C#": 1993,
+        "Batchfile": 176
+      },
+      "commits": 6,
+      "readmeImage": "https://github.com/user-attachments/assets/b1b70b4c-74de-4486-ab86-1b16b79d96a9"
+    },
+    {
+      "name": "git-helpers",
+      "description": "Two PowerShell helper scripts for everyday git flows.",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-12T13:40:42Z",
+      "pushedAt": "2026-10-12T14:01:33Z",
+      "url": "https://github.com/brgjr10/git-helpers",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "master",
+      "size": 11,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "PowerShell": 6511,
+        "Batchfile": 222
+      },
+      "commits": 4,
+      "readmeImage": "https://github.com/user-attachments/assets/46de530c-9964-4e38-a281-031145aded95"
+    },
+    {
+      "name": "dev-nuke-windows",
+      "description": "A nuclear option for clearing developer bloat on Windows in one shot.",
+      "language": "Batchfile",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-06T01:00:29Z",
+      "pushedAt": "2026-10-09T00:07:58Z",
+      "url": "https://github.com/brgjr10/dev-nuke-windows",
+      "private": false,
+      "archived": true,
+      "defaultBranch": "main",
+      "size": 8,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Batchfile": 2152
+      },
+      "commits": 4,
+      "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
     },
     {
       "name": "HASSIO-Rainmeter-Widget",
