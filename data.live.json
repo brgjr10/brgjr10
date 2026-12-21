@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:18:00.938Z",
+  "generatedAt": "2026-12-21T14:57:24.616Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -29,7 +29,7 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-21T04:22:23Z",
+    "lastPush": "2026-12-21T05:18:02Z",
     "activeThisMonth": 324,
     "peakMonth": "2026-12",
     "peakMonthCommits": 324
@@ -37,7 +37,7 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28041638,
+      "bytes": 28041642,
       "pct": 65.3
     },
     {
@@ -144,7 +144,7 @@
       },
       {
         "end": "2026-10-19",
-        "count": 63
+        "count": 0
       },
       {
         "end": "2026-10-26",
@@ -218,7 +218,7 @@
       },
       {
         "month": "2026-05",
-        "count": 94
+        "count": 0
       },
       {
         "month": "2026-06",
@@ -299,7 +299,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 24112,
+      "size": 24339,
       "openIssues": 48,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/kaleidosync/",
@@ -329,7 +329,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 13712,
+      "size": 13775,
       "openIssues": 37,
       "license": "MIT",
       "homepage": "",
@@ -357,7 +357,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 4453,
+      "size": 4653,
       "openIssues": 27,
       "license": "MIT",
       "homepage": "",
@@ -430,6 +430,33 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-21T05:18:02Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 280,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 266996,
+        "JavaScript": 71209,
+        "PowerShell": 202
+      },
+      "commits": 4,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
       "name": "fixer",
       "description": "Automatic fixer for issues created by on Github repos.",
       "language": "Python",
@@ -442,7 +469,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 176,
+      "size": 178,
       "openIssues": 38,
       "license": "",
       "homepage": "",
@@ -469,7 +496,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "master",
-      "size": 3712,
+      "size": 3717,
       "openIssues": 31,
       "license": "MIT",
       "homepage": "",
@@ -498,7 +525,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "master",
-      "size": 954,
+      "size": 1047,
       "openIssues": 17,
       "license": "MIT",
       "homepage": "",
@@ -528,7 +555,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 903,
+      "size": 948,
       "openIssues": 22,
       "license": "MIT",
       "homepage": "",
@@ -557,7 +584,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 1007,
+      "size": 1015,
       "openIssues": 17,
       "license": "MIT",
       "homepage": "",
@@ -586,7 +613,7 @@
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 393,
+      "size": 421,
       "openIssues": 15,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/issuez/",
@@ -628,33 +655,6 @@
       },
       "commits": 20,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/gitphoto/master/image.png"
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-20T21:30:00Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 275,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 266992,
-        "JavaScript": 71209,
-        "PowerShell": 202
-      },
-      "commits": 4,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "github-pulse",
