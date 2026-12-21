@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:29:58.985Z",
+  "generatedAt": "2026-12-21T05:18:00.938Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -23,13 +23,13 @@
     "starRepos": [
       "watson-osint-linux",
       "kaleidosync",
-      "satellite-app",
       "Zima-MCP",
+      "satellite-app",
       "radioapp",
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-20T17:12:35Z",
+    "lastPush": "2026-12-21T04:22:23Z",
     "activeThisMonth": 324,
     "peakMonth": "2026-12",
     "peakMonthCommits": 324
@@ -37,7 +37,7 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28041641,
+      "bytes": 28041638,
       "pct": 65.3
     },
     {
@@ -119,68 +119,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-09-06",
+        "end": "2026-09-07",
         "count": 0
       },
       {
-        "end": "2026-09-13",
+        "end": "2026-09-14",
         "count": 0
       },
       {
-        "end": "2026-09-20",
+        "end": "2026-09-21",
         "count": 0
       },
       {
-        "end": "2026-09-27",
+        "end": "2026-09-28",
+        "count": 23
+      },
+      {
+        "end": "2026-10-05",
+        "count": 146
+      },
+      {
+        "end": "2026-10-12",
+        "count": 37
+      },
+      {
+        "end": "2026-10-19",
+        "count": 63
+      },
+      {
+        "end": "2026-10-26",
+        "count": 54
+      },
+      {
+        "end": "2026-11-02",
+        "count": 76
+      },
+      {
+        "end": "2026-11-09",
         "count": 0
       },
       {
-        "end": "2026-10-04",
-        "count": 155
+        "end": "2026-11-16",
+        "count": 80
       },
       {
-        "end": "2026-10-11",
-        "count": 0
+        "end": "2026-11-23",
+        "count": 79
       },
       {
-        "end": "2026-10-18",
-        "count": 0
+        "end": "2026-11-30",
+        "count": 37
       },
       {
-        "end": "2026-10-25",
-        "count": 0
+        "end": "2026-12-07",
+        "count": 274
       },
       {
-        "end": "2026-11-01",
-        "count": 0
+        "end": "2026-12-14",
+        "count": 46
       },
       {
-        "end": "2026-11-08",
-        "count": 61
-      },
-      {
-        "end": "2026-11-15",
-        "count": 48
-      },
-      {
-        "end": "2026-11-22",
-        "count": 111
-      },
-      {
-        "end": "2026-11-29",
-        "count": 28
-      },
-      {
-        "end": "2026-12-06",
-        "count": 237
-      },
-      {
-        "end": "2026-12-13",
-        "count": 64
-      },
-      {
-        "end": "2026-12-20",
-        "count": 32
+        "end": "2026-12-21",
+        "count": 4
       }
     ],
     "months": [
@@ -294,13 +294,13 @@
         "webgl"
       ],
       "createdAt": "2026-11-16T05:20:26Z",
-      "pushedAt": "2026-12-14T20:59:19Z",
+      "pushedAt": "2026-12-21T04:22:23Z",
       "url": "https://github.com/brgjr10/kaleidosync",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
       "size": 24112,
-      "openIssues": 44,
+      "openIssues": 48,
       "license": "MIT",
       "homepage": "https://brgjr10.github.io/kaleidosync/",
       "watchers": 1,
@@ -317,34 +317,6 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kaleidosync/main/logo.png"
     },
     {
-      "name": "satellite-app",
-      "description": "A futuristic 3D globe visualization combining live traffic cameras, CCTV feeds, Flock ALPR locations, police tracking, and crime data.",
-      "language": "CSS",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:39Z",
-      "pushedAt": "2026-12-14T20:10:09Z",
-      "url": "https://github.com/brgjr10/satellite-app",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 4453,
-      "openIssues": 21,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 1,
-      "hasPages": false,
-      "languages": {
-        "CSS": 84270,
-        "JavaScript": 75563,
-        "TypeScript": 65181,
-        "HTML": 637
-      },
-      "commits": 27,
-      "readmeImage": "https://github.com/user-attachments/assets/33334040-4f91-4abf-a993-2cd520e10bfc"
-    },
-    {
       "name": "Zima-MCP",
       "description": "Zima Terminal MCP — MCP server providing SSH terminal access to ZimaOS.",
       "language": "TypeScript",
@@ -352,13 +324,13 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-07-22T15:18:52Z",
-      "pushedAt": "2026-12-14T20:05:01Z",
+      "pushedAt": "2026-12-21T04:22:08Z",
       "url": "https://github.com/brgjr10/Zima-MCP",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
       "size": 13712,
-      "openIssues": 34,
+      "openIssues": 37,
       "license": "MIT",
       "homepage": "",
       "watchers": 1,
@@ -371,6 +343,34 @@
       },
       "commits": 24,
       "readmeImage": "https://github.com/user-attachments/assets/320b91ce-f93e-4bd5-988b-400dd20e1248"
+    },
+    {
+      "name": "satellite-app",
+      "description": "A futuristic 3D globe visualization combining live traffic cameras, CCTV feeds, Flock ALPR locations, police tracking, and crime data.",
+      "language": "CSS",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:39Z",
+      "pushedAt": "2026-12-21T04:22:05Z",
+      "url": "https://github.com/brgjr10/satellite-app",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 4453,
+      "openIssues": 27,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 1,
+      "hasPages": false,
+      "languages": {
+        "CSS": 84270,
+        "JavaScript": 75563,
+        "TypeScript": 65181,
+        "HTML": 637
+      },
+      "commits": 27,
+      "readmeImage": "https://github.com/user-attachments/assets/33334040-4f91-4abf-a993-2cd520e10bfc"
     },
     {
       "name": "radioapp",
@@ -430,31 +430,31 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
+      "name": "fixer",
+      "description": "Automatic fixer for issues created by on Github repos.",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-20T17:12:35Z",
-      "url": "https://github.com/brgjr10/brgjr10",
+      "createdAt": "2026-11-29T21:00:50Z",
+      "pushedAt": "2026-12-21T04:22:21Z",
+      "url": "https://github.com/brgjr10/fixer",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 275,
-      "openIssues": 10,
+      "size": 176,
+      "openIssues": 38,
       "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "homepage": "",
       "watchers": 0,
-      "hasPages": true,
+      "hasPages": false,
       "languages": {
-        "HTML": 266995,
-        "JavaScript": 71209,
-        "PowerShell": 202
+        "Python": 87116,
+        "HTML": 77463,
+        "Dockerfile": 1036
       },
-      "commits": 4,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+      "commits": 50,
+      "readmeImage": ""
     },
     {
       "name": "dispo-deals",
@@ -464,13 +464,13 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-12-15T17:33:45Z",
+      "pushedAt": "2026-12-21T04:21:56Z",
       "url": "https://github.com/brgjr10/dispo-deals",
       "private": false,
       "archived": false,
       "defaultBranch": "master",
       "size": 3712,
-      "openIssues": 29,
+      "openIssues": 31,
       "license": "MIT",
       "homepage": "",
       "watchers": 0,
@@ -484,6 +484,177 @@
       },
       "commits": 89,
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
+    },
+    {
+      "name": "odot-dashboard",
+      "description": "Interactive dashboard for ODOT cameras, Weather, Pain/migraine + driving risk summaries, and Traffic alerts.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-07-22T15:18:35Z",
+      "pushedAt": "2026-12-21T04:21:39Z",
+      "url": "https://github.com/brgjr10/odot-dashboard",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 954,
+      "openIssues": 17,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 151836,
+        "HTML": 14101,
+        "CSS": 12207,
+        "Python": 9407,
+        "PowerShell": 2878,
+        "Dockerfile": 485
+      },
+      "commits": 83,
+      "readmeImage": "https://github.com/user-attachments/assets/0ffa7048-7c39-4806-b282-656ca42b9e29"
+    },
+    {
+      "name": "drawpyo",
+      "description": "Visual project planning and diagramming tool built with Electron, React, and Konva",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-23T15:12:31Z",
+      "pushedAt": "2026-12-21T04:21:38Z",
+      "url": "https://github.com/brgjr10/drawpyo",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 903,
+      "openIssues": 22,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "TypeScript": 108222,
+        "Python": 52617,
+        "CSS": 4660,
+        "PowerShell": 619,
+        "HTML": 294
+      },
+      "commits": 70,
+      "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
+    },
+    {
+      "name": "PatrolTube",
+      "description": "FastAPI + yt-dlp web app for searching and displaying Ohio police bodycam and dashcam videos from YouTube. Deployed via Docker at port 8001.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-01T23:23:08Z",
+      "pushedAt": "2026-12-21T04:21:32Z",
+      "url": "https://github.com/brgjr10/PatrolTube",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 1007,
+      "openIssues": 17,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 80619,
+        "HTML": 29583,
+        "CSS": 11971,
+        "JavaScript": 4884,
+        "Dockerfile": 1309
+      },
+      "commits": 40,
+      "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
+    },
+    {
+      "name": "issuez",
+      "description": "The quick start, full account based GitHub Issue dashboard. ",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-08-24T20:11:05Z",
+      "pushedAt": "2026-12-21T04:21:23Z",
+      "url": "https://github.com/brgjr10/issuez",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 393,
+      "openIssues": 15,
+      "license": "MIT",
+      "homepage": "https://brgjr10.github.io/issuez/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "JavaScript": 134590,
+        "CSS": 36456,
+        "Dockerfile": 2625,
+        "HTML": 1401
+      },
+      "commits": 72,
+      "readmeImage": "https://github.com/user-attachments/assets/6859a83c-9541-4a38-939b-59ef5084809f"
+    },
+    {
+      "name": "gitphoto",
+      "description": "Service that renders a cover photo for any GitHub repo using metadata from the GitHub API.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-09-30T02:54:47Z",
+      "pushedAt": "2026-12-21T04:21:20Z",
+      "url": "https://github.com/brgjr10/gitphoto",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 425,
+      "openIssues": 19,
+      "license": "",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "JavaScript": 133991,
+        "CSS": 8371,
+        "HTML": 3847,
+        "Dockerfile": 1504
+      },
+      "commits": 20,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/gitphoto/master/image.png"
+    },
+    {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-20T21:30:00Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 275,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 266992,
+        "JavaScript": 71209,
+        "PowerShell": 202
+      },
+      "commits": 4,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "github-pulse",
@@ -547,93 +718,6 @@
       "readmeImage": "https://raw.githubusercontent.com/brgjr10/kvistcode/main/apps/desktop/src-tauri/icons/icon.svg"
     },
     {
-      "name": "odot-dashboard",
-      "description": "Interactive dashboard for ODOT cameras, Weather, Pain/migraine + driving risk summaries, and Traffic alerts.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:35Z",
-      "pushedAt": "2026-12-14T20:05:50Z",
-      "url": "https://github.com/brgjr10/odot-dashboard",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 954,
-      "openIssues": 15,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 151836,
-        "HTML": 14101,
-        "CSS": 12207,
-        "Python": 9407,
-        "PowerShell": 2878,
-        "Dockerfile": 485
-      },
-      "commits": 83,
-      "readmeImage": "https://github.com/user-attachments/assets/0ffa7048-7c39-4806-b282-656ca42b9e29"
-    },
-    {
-      "name": "PatrolTube",
-      "description": "FastAPI + yt-dlp web app for searching and displaying Ohio police bodycam and dashcam videos from YouTube. Deployed via Docker at port 8001.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-01T23:23:08Z",
-      "pushedAt": "2026-12-14T20:05:19Z",
-      "url": "https://github.com/brgjr10/PatrolTube",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 1007,
-      "openIssues": 13,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 80619,
-        "HTML": 29583,
-        "CSS": 11971,
-        "JavaScript": 4884,
-        "Dockerfile": 1309
-      },
-      "commits": 40,
-      "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
-    },
-    {
-      "name": "issuez",
-      "description": "The quick start, full account based GitHub Issue dashboard. ",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-24T20:11:05Z",
-      "pushedAt": "2026-12-14T20:05:09Z",
-      "url": "https://github.com/brgjr10/issuez",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 393,
-      "openIssues": 13,
-      "license": "MIT",
-      "homepage": "https://brgjr10.github.io/issuez/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "JavaScript": 134590,
-        "CSS": 36456,
-        "Dockerfile": 2625,
-        "HTML": 1401
-      },
-      "commits": 72,
-      "readmeImage": "https://github.com/user-attachments/assets/6859a83c-9541-4a38-939b-59ef5084809f"
-    },
-    {
       "name": "auto-issuez",
       "description": "Automated bug hunter that scans repositories for code issues and creates GitHub issues automatically.",
       "language": "HTML",
@@ -660,90 +744,6 @@
       },
       "commits": 33,
       "readmeImage": "https://github.com/user-attachments/assets/e6ff3e2d-e2af-4cde-b8c7-0d20ef15966f"
-    },
-    {
-      "name": "drawpyo",
-      "description": "Visual project planning and diagramming tool built with Electron, React, and Konva",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-08-23T15:12:31Z",
-      "pushedAt": "2026-12-14T04:23:05Z",
-      "url": "https://github.com/brgjr10/drawpyo",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 903,
-      "openIssues": 21,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "TypeScript": 108222,
-        "Python": 52617,
-        "CSS": 4660,
-        "PowerShell": 619,
-        "HTML": 294
-      },
-      "commits": 70,
-      "readmeImage": "https://github.com/user-attachments/assets/d3d772a0-01f9-4074-8d54-fc2afae1023d"
-    },
-    {
-      "name": "fixer",
-      "description": "Automatic fixer for issues created by on Github repos.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-11-29T21:00:50Z",
-      "pushedAt": "2026-12-14T04:22:03Z",
-      "url": "https://github.com/brgjr10/fixer",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 176,
-      "openIssues": 37,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 87116,
-        "HTML": 77463,
-        "Dockerfile": 1036
-      },
-      "commits": 50,
-      "readmeImage": ""
-    },
-    {
-      "name": "gitphoto",
-      "description": "Service that renders a cover photo for any GitHub repo using metadata from the GitHub API.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-09-30T02:54:47Z",
-      "pushedAt": "2026-12-14T04:21:50Z",
-      "url": "https://github.com/brgjr10/gitphoto",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 425,
-      "openIssues": 19,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 133991,
-        "CSS": 8371,
-        "HTML": 3847,
-        "Dockerfile": 1504
-      },
-      "commits": 20,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/gitphoto/master/image.png"
     },
     {
       "name": "plane-tracker",
