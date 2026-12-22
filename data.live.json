@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:57:24.616Z",
+  "generatedAt": "2026-12-22T00:25:05.609Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -13,12 +13,12 @@
     "createdAt": "2025-09-13T23:57:15Z",
     "followers": 2,
     "following": 6,
-    "publicRepos": 43
+    "publicRepos": 44
   },
   "totals": {
-    "publicRepos": 43,
-    "ownedRepos": 43,
-    "commits": 1189,
+    "publicRepos": 44,
+    "ownedRepos": 44,
+    "commits": 1217,
     "stars": 7,
     "starRepos": [
       "watson-osint-linux",
@@ -29,21 +29,21 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-21T05:18:02Z",
-    "activeThisMonth": 324,
+    "lastPush": "2026-12-22T00:01:25Z",
+    "activeThisMonth": 352,
     "peakMonth": "2026-12",
-    "peakMonthCommits": 324
+    "peakMonthCommits": 352
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28041642,
-      "pct": 65.3
+      "bytes": 28042133,
+      "pct": 65.2
     },
     {
       "name": "TypeScript",
       "bytes": 5653525,
-      "pct": 13.2
+      "pct": 13.1
     },
     {
       "name": "Rust",
@@ -57,8 +57,8 @@
     },
     {
       "name": "Python",
-      "bytes": 1911460,
-      "pct": 4.4
+      "bytes": 1926866,
+      "pct": 4.5
     },
     {
       "name": "CSS",
@@ -86,13 +86,13 @@
       "pct": 0.1
     },
     {
-      "name": "Dockerfile",
-      "bytes": 16770,
+      "name": "Shell",
+      "bytes": 19629,
       "pct": 0
     },
     {
-      "name": "Shell",
-      "bytes": 14963,
+      "name": "Dockerfile",
+      "bytes": 16770,
       "pct": 0
     },
     {
@@ -119,68 +119,68 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-09-07",
+        "end": "2026-09-08",
         "count": 0
       },
       {
-        "end": "2026-09-14",
+        "end": "2026-09-15",
         "count": 0
       },
       {
-        "end": "2026-09-21",
+        "end": "2026-09-22",
         "count": 0
       },
       {
-        "end": "2026-09-28",
-        "count": 23
+        "end": "2026-09-29",
+        "count": 42
       },
       {
-        "end": "2026-10-05",
-        "count": 146
+        "end": "2026-10-06",
+        "count": 143
       },
       {
-        "end": "2026-10-12",
-        "count": 37
+        "end": "2026-10-13",
+        "count": 30
       },
       {
-        "end": "2026-10-19",
-        "count": 0
+        "end": "2026-10-20",
+        "count": 69
       },
       {
-        "end": "2026-10-26",
-        "count": 54
+        "end": "2026-10-27",
+        "count": 39
       },
       {
-        "end": "2026-11-02",
+        "end": "2026-11-03",
         "count": 76
       },
       {
-        "end": "2026-11-09",
+        "end": "2026-11-10",
         "count": 0
       },
       {
-        "end": "2026-11-16",
-        "count": 80
+        "end": "2026-11-17",
+        "count": 136
       },
       {
-        "end": "2026-11-23",
-        "count": 79
+        "end": "2026-11-24",
+        "count": 23
       },
       {
-        "end": "2026-11-30",
-        "count": 37
+        "end": "2026-12-01",
+        "count": 190
       },
       {
-        "end": "2026-12-07",
-        "count": 274
+        "end": "2026-12-08",
+        "count": 139
       },
       {
-        "end": "2026-12-14",
-        "count": 46
+        "end": "2026-12-15",
+        "count": 32
       },
       {
-        "end": "2026-12-21",
-        "count": 4
+        "end": "2026-12-22",
+        "count": 28
       }
     ],
     "months": [
@@ -218,7 +218,7 @@
       },
       {
         "month": "2026-05",
-        "count": 0
+        "count": 94
       },
       {
         "month": "2026-06",
@@ -246,7 +246,7 @@
       },
       {
         "month": "2026-12",
-        "count": 324
+        "count": 352
       }
     ]
   },
@@ -430,6 +430,61 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
+      "name": "dispo-deals",
+      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-12T13:54:20Z",
+      "pushedAt": "2026-12-22T00:01:25Z",
+      "url": "https://github.com/brgjr10/dispo-deals",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "master",
+      "size": 3859,
+      "openIssues": 31,
+      "license": "MIT",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 855184,
+        "HTML": 273158,
+        "JavaScript": 103692,
+        "CSS": 9636,
+        "Dockerfile": 1031
+      },
+      "commits": 95,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
+    },
+    {
+      "name": "ssh-message-sync",
+      "description": "SMS automation that receives messages over SSH, pushes a notification to your desktop, and saves them in a desktop viewer.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-21T20:22:56Z",
+      "pushedAt": "2026-12-21T22:47:46Z",
+      "url": "https://github.com/brgjr10/ssh-message-sync",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 11930,
+      "openIssues": 0,
+      "license": "",
+      "homepage": "",
+      "watchers": 0,
+      "hasPages": false,
+      "languages": {
+        "Python": 12809,
+        "Shell": 4666
+      },
+      "commits": 22,
+      "readmeImage": "https://github.com/user-attachments/assets/d32eac6e-7b00-4eee-9009-2381c1dd9c36"
+    },
+    {
       "name": "brgjr10",
       "description": "GitHub Profile README",
       "language": "HTML",
@@ -437,19 +492,19 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-21T05:18:02Z",
+      "pushedAt": "2026-12-21T14:57:25Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 280,
+      "size": 282,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 266996,
+        "HTML": 266995,
         "JavaScript": 71209,
         "PowerShell": 202
       },
@@ -482,35 +537,6 @@
       },
       "commits": 50,
       "readmeImage": ""
-    },
-    {
-      "name": "dispo-deals",
-      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-12-21T04:21:56Z",
-      "url": "https://github.com/brgjr10/dispo-deals",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 3717,
-      "openIssues": 31,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 852587,
-        "HTML": 272666,
-        "JavaScript": 103692,
-        "CSS": 9636,
-        "Dockerfile": 1031
-      },
-      "commits": 89,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
     },
     {
       "name": "odot-dashboard",
