@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:51:12.040Z",
+  "generatedAt": "2026-12-23T13:36:39.654Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -29,7 +29,7 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-23T04:32:21Z",
+    "lastPush": "2026-12-23T05:51:13Z",
     "activeThisMonth": 385,
     "peakMonth": "2026-12",
     "peakMonthCommits": 385
@@ -37,7 +37,7 @@
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28059227,
+      "bytes": 28059840,
       "pct": 65.1
     },
     {
@@ -218,7 +218,7 @@
       },
       {
         "month": "2026-05",
-        "count": 94
+        "count": 0
       },
       {
         "month": "2026-06",
@@ -230,11 +230,11 @@
       },
       {
         "month": "2026-08",
-        "count": 0
+        "count": 142
       },
       {
         "month": "2026-09",
-        "count": 0
+        "count": 53
       },
       {
         "month": "2026-10",
@@ -430,6 +430,33 @@
       "readmeImage": "https://github.com/user-attachments/assets/900a0f16-423d-44e9-aeb9-9cb924b46b95"
     },
     {
+      "name": "brgjr10",
+      "description": "GitHub Profile README",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-04T22:40:38Z",
+      "pushedAt": "2026-12-23T05:51:13Z",
+      "url": "https://github.com/brgjr10/brgjr10",
+      "private": false,
+      "archived": false,
+      "defaultBranch": "main",
+      "size": 368,
+      "openIssues": 10,
+      "license": "",
+      "homepage": "https://brgjr10.github.io/brgjr10/",
+      "watchers": 0,
+      "hasPages": true,
+      "languages": {
+        "HTML": 268244,
+        "JavaScript": 71209,
+        "PowerShell": 202
+      },
+      "commits": 4,
+      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
+    },
+    {
       "name": "dispo-deals",
       "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
       "language": "Python",
@@ -508,33 +535,6 @@
       },
       "commits": 17,
       "readmeImage": ""
-    },
-    {
-      "name": "brgjr10",
-      "description": "GitHub Profile README",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-22T22:59:04Z",
-      "url": "https://github.com/brgjr10/brgjr10",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 295,
-      "openIssues": 10,
-      "license": "",
-      "homepage": "https://brgjr10.github.io/brgjr10/",
-      "watchers": 0,
-      "hasPages": true,
-      "languages": {
-        "HTML": 267631,
-        "JavaScript": 71209,
-        "PowerShell": 202
-      },
-      "commits": 4,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/brgjr10/main/assets/header.svg"
     },
     {
       "name": "fixer",
