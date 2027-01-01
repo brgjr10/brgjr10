@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:27:12.168Z",
+  "generatedAt": "2027-01-01T06:33:31.899Z",
   "handle": "brgjr10",
   "tokenKind": "pat",
   "commitsScopedToThisRepo": false,
@@ -13,12 +13,12 @@
     "createdAt": "2025-09-13T23:57:15Z",
     "followers": 2,
     "following": 6,
-    "publicRepos": 45
+    "publicRepos": 38
   },
   "totals": {
-    "publicRepos": 45,
-    "ownedRepos": 45,
-    "commits": 1301,
+    "publicRepos": 38,
+    "ownedRepos": 38,
+    "commits": 1142,
     "stars": 7,
     "starRepos": [
       "watson-osint-linux",
@@ -29,45 +29,45 @@
       "custom-dashboard"
     ],
     "languages": 16,
-    "lastPush": "2026-12-31T14:19:56Z",
-    "activeThisMonth": 436,
+    "lastPush": "2026-12-31T23:27:13Z",
+    "activeThisMonth": 0,
     "peakMonth": "2026-12",
-    "peakMonthCommits": 436
+    "peakMonthCommits": 397
   },
   "languages": [
     {
       "name": "HTML",
-      "bytes": 28059849,
-      "pct": 65
+      "bytes": 21914979,
+      "pct": 61.7
     },
     {
       "name": "TypeScript",
-      "bytes": 5654015,
-      "pct": 13.1
+      "bytes": 5635558,
+      "pct": 15.9
     },
     {
       "name": "Rust",
       "bytes": 3923487,
-      "pct": 9.1
+      "pct": 11
     },
     {
       "name": "JavaScript",
-      "bytes": 2742344,
-      "pct": 6.3
+      "bytes": 2505849,
+      "pct": 7.1
     },
     {
       "name": "Python",
-      "bytes": 1989589,
-      "pct": 4.6
+      "bytes": 823993,
+      "pct": 2.3
     },
     {
       "name": "CSS",
-      "bytes": 565767,
+      "bytes": 466965,
       "pct": 1.3
     },
     {
       "name": "PowerShell",
-      "bytes": 91736,
+      "bytes": 81885,
       "pct": 0.2
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 16770,
+      "bytes": 15609,
       "pct": 0
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "name": "Batchfile",
-      "bytes": 3640,
+      "bytes": 3586,
       "pct": 0
     },
     {
@@ -119,67 +119,67 @@
   "activity": {
     "weeks": [
       {
-        "end": "2026-09-17",
+        "end": "2026-09-18",
         "count": 0
       },
       {
-        "end": "2026-09-24",
+        "end": "2026-09-25",
         "count": 0
       },
       {
-        "end": "2026-10-01",
+        "end": "2026-10-02",
         "count": 107
       },
       {
-        "end": "2026-10-08",
-        "count": 82
+        "end": "2026-10-09",
+        "count": 79
       },
       {
-        "end": "2026-10-15",
-        "count": 75
+        "end": "2026-10-16",
+        "count": 10
       },
       {
-        "end": "2026-10-22",
-        "count": 25
+        "end": "2026-10-23",
+        "count": 20
       },
       {
-        "end": "2026-10-29",
-        "count": 34
+        "end": "2026-10-30",
+        "count": 0
       },
       {
-        "end": "2026-11-05",
+        "end": "2026-11-06",
         "count": 76
       },
       {
-        "end": "2026-11-12",
+        "end": "2026-11-13",
         "count": 48
       },
       {
-        "end": "2026-11-19",
-        "count": 105
+        "end": "2026-11-20",
+        "count": 111
       },
       {
-        "end": "2026-11-26",
-        "count": 8
+        "end": "2026-11-27",
+        "count": 2
       },
       {
-        "end": "2026-12-03",
-        "count": 201
+        "end": "2026-12-04",
+        "count": 239
       },
       {
-        "end": "2026-12-10",
-        "count": 130
+        "end": "2026-12-11",
+        "count": 76
       },
       {
-        "end": "2026-12-17",
-        "count": 36
+        "end": "2026-12-18",
+        "count": 31
       },
       {
-        "end": "2026-12-24",
-        "count": 56
+        "end": "2026-12-25",
+        "count": 38
       },
       {
-        "end": "2026-12-31",
+        "end": "2027-01-01",
         "count": 48
       }
     ],
@@ -226,11 +226,11 @@
       },
       {
         "month": "2026-07",
-        "count": 34
+        "count": 31
       },
       {
         "month": "2026-08",
-        "count": 142
+        "count": 132
       },
       {
         "month": "2026-09",
@@ -238,7 +238,7 @@
       },
       {
         "month": "2026-10",
-        "count": 270
+        "count": 163
       },
       {
         "month": "2026-11",
@@ -246,7 +246,11 @@
       },
       {
         "month": "2026-12",
-        "count": 436
+        "count": 397
+      },
+      {
+        "month": "2027-01",
+        "count": 0
       }
     ]
   },
@@ -437,19 +441,19 @@
       "forks": 0,
       "topics": [],
       "createdAt": "2026-10-04T22:40:38Z",
-      "pushedAt": "2026-12-31T14:19:56Z",
+      "pushedAt": "2026-12-31T23:27:13Z",
       "url": "https://github.com/brgjr10/brgjr10",
       "private": false,
       "archived": false,
       "defaultBranch": "main",
-      "size": 956,
+      "size": 958,
       "openIssues": 10,
       "license": "",
       "homepage": "https://brgjr10.github.io/brgjr10/",
       "watchers": 0,
       "hasPages": true,
       "languages": {
-        "HTML": 268253,
+        "HTML": 268255,
         "JavaScript": 71209,
         "PowerShell": 202
       },
@@ -484,35 +488,6 @@
       },
       "commits": 40,
       "readmeImage": "https://github.com/user-attachments/assets/6c91ea0b-7d04-47e7-9227-0e22bf8e2445"
-    },
-    {
-      "name": "dispo-deals",
-      "description": "A self-hosted multi-store deals dashboard (Built for dispensaries)",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-12T13:54:20Z",
-      "pushedAt": "2026-12-28T15:47:56Z",
-      "url": "https://github.com/brgjr10/dispo-deals",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "master",
-      "size": 4249,
-      "openIssues": 38,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 859886,
-        "HTML": 277091,
-        "JavaScript": 104071,
-        "CSS": 9636,
-        "Dockerfile": 1031
-      },
-      "commits": 107,
-      "readmeImage": "https://raw.githubusercontent.com/brgjr10/dispo-deals/master/readme_cover.jpg"
     },
     {
       "name": "issuez",
@@ -1040,35 +1015,6 @@
       "readmeImage": "https://github.com/user-attachments/assets/66a786e7-b82a-4055-83fe-4d2ada6eaa53"
     },
     {
-      "name": "WFProj",
-      "description": "Warframe Part Tracker — interactive tracker with live market data.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:50Z",
-      "pushedAt": "2026-10-25T05:10:13Z",
-      "url": "https://github.com/brgjr10/WFProj",
-      "private": false,
-      "archived": false,
-      "defaultBranch": "main",
-      "size": 68810,
-      "openIssues": 12,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "HTML": 5787912,
-        "JavaScript": 51424,
-        "CSS": 8217,
-        "Python": 6073,
-        "Dockerfile": 130
-      },
-      "commits": 36,
-      "readmeImage": ""
-    },
-    {
       "name": "ez-resolution-changer",
       "description": "Host Resolution Matching for Moonlight Streaming",
       "language": "PowerShell",
@@ -1145,32 +1091,6 @@
       },
       "commits": 4,
       "readmeImage": "https://github.com/user-attachments/assets/8b6bd03d-0320-42e7-8adb-b61e2fc1fc9b"
-    },
-    {
-      "name": "HASSIO-Rainmeter-Widget",
-      "description": "A Home Assistant widget built for Rainmeter. ",
-      "language": "PowerShell",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-10-06T18:29:19Z",
-      "pushedAt": "2026-10-08T00:15:13Z",
-      "url": "https://github.com/brgjr10/HASSIO-Rainmeter-Widget",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 202,
-      "openIssues": 0,
-      "license": "",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "PowerShell": 9851,
-        "JavaScript": 3723
-      },
-      "commits": 5,
-      "readmeImage": ""
     },
     {
       "name": "kilo-agent-mgr",
@@ -1254,114 +1174,6 @@
       },
       "commits": 99,
       "readmeImage": "https://github.com/user-attachments/assets/4d49cb6f-e254-4094-8f88-fba4151cf736"
-    },
-    {
-      "name": "DeadVisionAi",
-      "description": "Full-stack AI platform combining local inference, vector search, and intelligent routing.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:17Z",
-      "pushedAt": "2026-08-25T17:01:34Z",
-      "url": "https://github.com/brgjr10/DeadVisionAi",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "master",
-      "size": 1889,
-      "openIssues": 1,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "Python": 299637,
-        "CSS": 76300,
-        "JavaScript": 58804,
-        "TypeScript": 18457,
-        "HTML": 16429
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/a75045f0-1153-4055-9dce-251bd427e765"
-    },
-    {
-      "name": "FactorApp",
-      "description": "An Electron desktop app for Windows that loads your Factor 75 weekly delivery and lets you check off meals you've eaten.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:23Z",
-      "pushedAt": "2026-08-25T17:01:25Z",
-      "url": "https://github.com/brgjr10/FactorApp",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "master",
-      "size": 59,
-      "openIssues": 1,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "JavaScript": 17481,
-        "CSS": 4649,
-        "HTML": 1714,
-        "Batchfile": 54
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/27881d28-9f2e-4afb-843d-1aa8765ec9f0"
-    },
-    {
-      "name": "Grocery_List",
-      "description": "Simple grocery list web app.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:26Z",
-      "pushedAt": "2026-08-25T17:01:21Z",
-      "url": "https://github.com/brgjr10/Grocery_List",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "master",
-      "size": 11,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "HTML": 33372
-      },
-      "commits": 3,
-      "readmeImage": ""
-    },
-    {
-      "name": "WFProfileManager",
-      "description": "Analyze your profile.json and discover what to do today.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "createdAt": "2026-07-22T15:18:48Z",
-      "pushedAt": "2026-08-25T17:01:03Z",
-      "url": "https://github.com/brgjr10/WFProfileManager",
-      "private": false,
-      "archived": true,
-      "defaultBranch": "main",
-      "size": 95,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "watchers": 0,
-      "hasPages": false,
-      "languages": {
-        "HTML": 28354,
-        "JavaScript": 992
-      },
-      "commits": 4,
-      "readmeImage": "https://github.com/user-attachments/assets/f6f788c5-3580-4529-add6-c2d81de95b50"
     },
     {
       "name": "strudel-ui",
