@@ -3493,21 +3493,22 @@
           '<button class="btn" data-copy="' + esc(r.url) + '.git">' + ICON.copy + 'Copy clone URL</button>' +
           (r.homepage && safeUrl(r.homepage) ? '<a class="btn" href="' + esc(safeUrl(r.homepage)) + '" target="_blank" rel="noopener">' + ICON.home + 'Homepage</a>' : '');
 
-        $('#drawer').style.width = (readmeHtml || r.readmeImage) ? 'min(760px, 94vw)' : 'min(520px, 100vw)';
+        var hasReadmeContent = readmeHtml || r.readmeImage;
+        $('#drawer').style.width = hasReadmeContent ? 'min(760px, 94vw)' : 'min(520px, 100vw)';
         $('#drawer').innerHTML =
           '<div class="drawer-head">' +
           '<div style="flex:1;min-width:0"><div class="nm">' + esc(r.name) + '</div><div class="bads">' + badges + '</div></div>' +
           '<button class="iconbtn drawer-close" aria-label="Close details">' + ICON.close + '</button>' +
           '</div>' +
           '<div class="drawer-body">' +
-          '<div class="readme-panel">' +
-          (readmeHtml
-            ? '<div class="readme-content">' + readmeHtml + '</div>'
-            : (r.readmeImage
-              ? '<div class="readme-empty"><img class="readme-img" src="' + esc(r.readmeImage) + '" alt="README cover for ' + esc(r.name) + '" loading="lazy" decoding="async" onerror="this.parentElement.remove()"><div style="font-size:11px;color:var(--muted);margin-top:6px">cover image</div></div>'
-              : '<div class="readme-empty">No README<br>for this repo</div>')
-          ) +
-          '</div>' +
+          (hasReadmeContent
+            ? '<div class="readme-panel">' +
+              (readmeHtml
+                ? '<div class="readme-content">' + readmeHtml + '</div>'
+                : '<div class="readme-empty"><img class="readme-img" src="' + esc(r.readmeImage) + '" alt="README cover for ' + esc(r.name) + '" loading="lazy" decoding="async" onerror="this.parentElement.remove()"><div style="font-size:11px;color:var(--muted);margin-top:6px">cover image</div></div>'
+              ) +
+              '</div>'
+            : '') +
           '<div class="meta-panel">' +
           (describe(r) ? '<p class="desc">' + esc(describe(r)) + '</p>' : '') +
           '<div class="drawer-actions">' + actions + '</div>' +
