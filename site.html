@@ -3451,7 +3451,8 @@
         var readme = await fetchReadme(r.name, r.defaultBranch);
         var md = readme.md || '';
         if (md.length > 10000) md = md.slice(0, 10000) + '\n\n*…truncated*';
-        var readmeHtml = md ? mdToHtml(md, readme.base) : '';
+        var readmeHtml = '';
+        try { readmeHtml = md ? mdToHtml(md, readme.base) : ''; } catch (e) { readmeHtml = '<p style="color:var(--red);font-family:var(--font-mono);font-size:12px">Failed to render README</p>'; }
         var entries = Object.entries(r.languages || {}).sort(function (a, b) { return b[1] - a[1]; });
         var total = entries.reduce(function (s, e) { return s + e[1]; }, 0);
         var langList = entries.length
