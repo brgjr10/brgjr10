@@ -3450,7 +3450,7 @@
         if (!r) return;
         var readme = await fetchReadme(r.name, r.defaultBranch);
         var readmeHtml = readme.md ? mdToHtml(readme.md, readme.base) : '';
-        if (readmeHtml.length > 15000) readmeHtml = readmeHtml.slice(0, 15000) + '<p style="color:var(--muted);font-family:var(--font-mono);font-size:12px;margin-top:12px">…truncated</p>';
+        if (readmeHtml.length > 10000) readmeHtml = readmeHtml.slice(0, 10000) + '<p style="color:var(--muted);font-family:var(--font-mono);font-size:12px;margin-top:12px">…truncated</p>';
         var entries = Object.entries(r.languages || {}).sort(function (a, b) { return b[1] - a[1]; });
         var total = entries.reduce(function (s, e) { return s + e[1]; }, 0);
         var langList = entries.length
